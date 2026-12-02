@@ -3,40 +3,87 @@
  "sample": false,
  "trends": [
   {
-   "name": "#happythanksgiving",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Thanksgiving & Friendsgiving Estetiği",
+   "heat": "Zirvede",
+   "desc": "Sonbahar sonu bir araya gelme ritüellerini, samimi akşam yemeklerini ve minnettarlık temasını kutlayan mevsimsel yaşam tarzı akımı.",
+   "why": "TikTok Creative Center verilerinde #happythanksgiving etiketi 1. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Kişiselleştirilebilir ahşap Şükran Günü isimlikleri, sonbahar motifli keten peçeteler ve Friendsgiving hatıra bardakları",
+   "product_keywords": [
+    {
+     "keyword": "thanksgiving table place cards",
+     "label": "şükran günü masa isimlikleri"
+    },
+    {
+     "keyword": "friendsgiving party favors",
+     "label": "friendsgiving parti hediyelikleri"
+    }
+   ]
   },
   {
-   "name": "#mylivejourney",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Wild West & Outlaw Gamer Estetiği",
+   "heat": "Yeni çıktı",
+   "desc": "Yeni oyun söylentileriyle tekrar canlanan vahşi batı, kovboy yaşam tarzı ve retro kanun kaçağı temalı oyuncu estetiği.",
+   "why": "Google Arama trendlerinde 'red dead redemption 3' araması hızla yükselişe geçti.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Vahşi batı ve kovboy grafikli eskitme masa matları, 'Wanted' konseptli kişiselleştirilmiş ahşap posterler.",
+   "product_keywords": [
+    {
+     "keyword": "western desk mat",
+     "label": "vahşi batı çalışma masası matı"
+    },
+    {
+     "keyword": "vintage cowboy wall art",
+     "label": "vintage kovboy duvar sanatı"
+    }
+   ]
   },
   {
-   "name": "#theyearinentertainment",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "name": "Creator Milestones & Canlı Yayın Kültürü",
+   "heat": "Hızla yükseliyor",
+   "desc": "İçerik üreticilerinin yayıncılık serüvenlerini, ulaştıkları topluluk hedeflerini ve yayın arkası stüdyo deneyimlerini paylaşma hareketi.",
+   "why": "TikTok Creative Center'da #mylivejourney etiketi 2. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Canlı yayıncılar için arka planda sergilenebilecek kişiselleştirilmiş akrilik takipçi hedef plaketi ve LED stüdyo tabela",
+   "product_keywords": [
+    {
+     "keyword": "streamer milestone plaque",
+     "label": "yayıncı hedef başarı plaketi"
+    },
+    {
+     "keyword": "custom streamer studio sign",
+     "label": "kişiye özel yayıncı stüdyo tabelası"
+    }
+   ]
+  },
+  {
+   "name": "Yıl Sonu Pop Kültür & Medya Tracker Günlükleri",
+   "heat": "Yükseliyor",
+   "desc": "Yıl boyu tüketilen dizi, film ve eğlence anlarını belgeleyip nostaljik bir yıl sonu özeti çıkarma alışkanlığı.",
+   "why": "TikTok'ta #theyearinentertainment etiketi en popüler 3. akım olarak öne çıktı.",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "Kullanıcıların yıl boyunca tükettiği eğlence içeriklerini puanlayıp biriktirebileceği basılı veya dijital film/dizi taki",
+   "product_keywords": [
+    {
+     "keyword": "movie review journal",
+     "label": "film değerlendirme günlüğü"
+    },
+    {
+     "keyword": "entertainment tracker printable",
+     "label": "eğlence takip çizelgesi"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-01T05:17+00:00",
+ "trends_updated_at": "2026-12-02T00:38+00:00",
  "products": [
   {
    "name": "Kişiye özel kolye",
@@ -173,13 +220,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 4
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-01T22:56+00:00"
+ "generated_at": "2026-12-02T00:38+00:00"
 }

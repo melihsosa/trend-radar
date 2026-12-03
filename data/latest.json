@@ -59,7 +59,7 @@
     41,
     37
    ],
-   "stale": false
+   "stale": true
   },
   {
    "name": "Evcil hayvan portresi",
@@ -82,7 +82,7 @@
     7,
     6
    ],
-   "stale": false
+   "stale": true
   },
   {
    "name": "Kokulu mum",
@@ -105,7 +105,7 @@
     71,
     60
    ],
-   "stale": false
+   "stale": true
   },
   {
    "name": "Telefon süsü",
@@ -128,7 +128,7 @@
     41,
     38
    ],
-   "stale": false
+   "stale": true
   },
   {
    "name": "Tığ işi çanta",
@@ -151,10 +151,10 @@
     75,
     66
    ],
-   "stale": false
+   "stale": true
   }
  ],
- "products_updated_at": "2026-12-01T22:56+00:00",
+ "products_updated_at": "2026-12-03T04:05+00:00",
  "status": {
   "TikTok": {
    "ok": true,
@@ -177,9 +177,10 @@
    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 0,
+   "error": "Google Trends yanıt vermedi, önceki değerler gösteriliyor"
   }
  },
- "generated_at": "2026-12-03T01:14+00:00"
+ "generated_at": "2026-12-03T04:05+00:00"
 }

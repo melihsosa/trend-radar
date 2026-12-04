@@ -39,122 +39,122 @@
  "trends_updated_at": "2026-12-04T03:42+00:00",
  "products": [
   {
+   "name": "Evcil hayvan portresi",
+   "keyword": "custom pet portrait",
+   "origin": "İzleme listen",
+   "change": 18.2,
+   "spark": [
+    5,
+    4,
+    4,
+    5,
+    5,
+    4,
+    6,
+    6,
+    6,
+    7,
+    6,
+    5,
+    5,
+    4
+   ],
+   "stale": false
+  },
+  {
    "name": "Kişiye özel kolye",
    "keyword": "personalized necklace",
    "origin": "İzleme listen",
-   "change": 29.2,
+   "change": 15.4,
    "spark": [
-    29,
     28,
-    28,
-    28,
-    30,
+    31,
     34,
-    35,
+    34,
     29,
     31,
     47,
     45,
     44,
     41,
-    37
+    41,
+    33,
+    32,
+    34
    ],
-   "stale": true
-  },
-  {
-   "name": "Evcil hayvan portresi",
-   "keyword": "custom pet portrait",
-   "origin": "İzleme listen",
-   "change": 21.9,
-   "spark": [
-    5,
-    5,
-    5,
-    4,
-    4,
-    5,
-    4,
-    4,
-    4,
-    5,
-    7,
-    6,
-    7,
-    6
-   ],
-   "stale": true
+   "stale": false
   },
   {
    "name": "Kokulu mum",
    "keyword": "scented candle",
    "origin": "İzleme listen",
-   "change": 18.0,
+   "change": 13.5,
    "spark": [
-    55,
-    52,
-    49,
-    62,
+    63,
     67,
     61,
     59,
     60,
     55,
-    73,
-    76,
-    83,
     71,
-    60
+    75,
+    83,
+    70,
+    67,
+    64,
+    62,
+    74
    ],
-   "stale": true
+   "stale": false
   },
   {
    "name": "Telefon süsü",
    "keyword": "phone charm",
    "origin": "İzleme listen",
-   "change": 13.5,
+   "change": 6.5,
    "spark": [
-    35,
-    33,
-    37,
     41,
     41,
     40,
     39,
-    38,
-    35,
-    49,
+    36,
+    34,
+    48,
     50,
-    51,
+    50,
     41,
-    38
+    43,
+    41,
+    35,
+    37
    ],
-   "stale": true
+   "stale": false
   },
   {
    "name": "Tığ işi çanta",
    "keyword": "crochet bag",
    "origin": "İzleme listen",
-   "change": 12.5,
+   "change": 3.1,
    "spark": [
-    62,
-    63,
-    62,
-    83,
-    88,
+    82,
+    89,
     74,
-    73,
-    70,
-    74,
+    72,
+    71,
+    72,
     84,
     100,
     99,
     75,
-    66
+    76,
+    72,
+    66,
+    73
    ],
-   "stale": true
+   "stale": false
   }
  ],
- "products_updated_at": "2026-12-03T04:05+00:00",
+ "products_updated_at": "2026-12-04T05:25+00:00",
  "status": {
   "TikTok": {
    "ok": true,
@@ -177,10 +177,9 @@
    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
-   "ok": false,
-   "count": 0,
-   "error": "Google Trends yanıt vermedi, önceki değerler gösteriliyor"
+   "ok": true,
+   "count": 5
   }
  },
- "generated_at": "2026-12-04T03:42+00:00"
+ "generated_at": "2026-12-04T05:25+00:00"
 }

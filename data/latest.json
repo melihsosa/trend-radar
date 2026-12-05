@@ -3,40 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "#spotifywrapped",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Spotify Wrapped Estetiği",
+   "heat": "Zirvede",
+   "desc": "Kullanıcıların yıllık müzik dinleme özetlerini, favori sanatçılarını ve dinleme fişlerini kişiselleştirilmiş grafikler halinde sergilediği viral akım.",
+   "why": "TikTok trend etiketlerinde #spotifywrapped 1. sırada ve #wrapped 3. sırada yer alarak en üst sıraya yerleşti.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Kişiye özel dinleme istatistiklerini içeren akrilik müzik plaketleri veya alışveriş fişi formatında kişiselleştirilmiş W",
+   "product_keywords": [
+    {
+     "keyword": "spotify wrapped receipt poster",
+     "label": "spotify wrapped fiş posteri"
+    },
+    {
+     "keyword": "custom acrylic music plaque",
+     "label": "kişiye özel akrilik müzik plağı"
+    }
+   ]
   },
   {
-   "name": "#lunchinmycity",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Rockefeller Center Yılbaşı Teması",
+   "heat": "Hızla yükseliyor",
+   "desc": "New York'taki ikonik Rockefeller Center çam ağacının yakılmasıyla birlikte tetiklenen klasik Amerikan kış ve Noel nostaljisi.",
+   "why": "Google yükselen aramalarda 'rockefeller center' ağaç ışıklandırma töreniyle birlikte yüksek arama hacmine ulaştı.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Rockefeller Center ve New York kış manzarası illüstrasyonlu porselen/ahşap yılbaşı ağacı süsleri ve hatıra hediyelikleri",
+   "product_keywords": [
+    {
+     "keyword": "rockefeller center christmas ornament",
+     "label": "rockefeller center yılbaşı süsü"
+    },
+    {
+     "keyword": "nyc holiday tree decor",
+     "label": "new york temalı yılbaşı dekoru"
+    }
+   ]
   },
   {
-   "name": "#theapothecarydiaries",
+   "name": "Lunch In My City",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "desc": "Şehir hayatında öğle yemeği molalarını, yerel mekanları ve estetik paketli öğle yemeklerini paylaşma trendi.",
+   "why": "TikTok'ta #lunchinmycity etiketi en popüler 2. sırada yer alarak yükseliş gösterdi.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Şık, minimalist ve yeniden kullanılabilir estetik kanvas yemek taşıma çantaları ve kişiselleştirilebilir bento çantaları",
+   "product_keywords": [
+    {
+     "keyword": "aesthetic canvas lunch bag",
+     "label": "estetik kanvas öğle yemeği çantası"
+    },
+    {
+     "keyword": "insulated lunch tote",
+     "label": "yalıtımlı yemek taşıma çantası"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-05T14:51+00:00",
+ "trends_updated_at": "2026-12-05T22:04+00:00",
  "products": [
   {
    "name": "Kokulu mum",
@@ -173,13 +200,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-05T14:51+00:00"
+ "generated_at": "2026-12-05T22:04+00:00"
 }

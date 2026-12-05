@@ -3,40 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "#spotifywrapped",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Spotify Wrapped Estetiği",
+   "heat": "Zirvede",
+   "desc": "Yıl sonu müzik özetlerinin paylaşılmasıyla viral olan, kişiselleştirilmiş dinleme istatistikleri ve retro fiş/grafik tasarımları etrafında şekillenen popüler kültür akımı.",
+   "why": "TikTok trendlerinde #spotifywrapped etiketi 1. sıraya yerleşerek zirveye ulaştı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Kişiye özel en çok dinlenen şarkılar listesini içeren fiş (receipt) tarzı baskılı posterler ve akrilik anahtarlıklar.",
+   "product_keywords": [
+    {
+     "keyword": "custom music receipt print",
+     "label": "özel tasarım müzik fişi posteri"
+    },
+    {
+     "keyword": "personalized acrylic song plaque",
+     "label": "kişiselleştirilmiş akrilik şarkı plağı"
+    }
+   ]
   },
   {
-   "name": "#lunchinmycity",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "The Apothecary Diaries Fandomu",
+   "heat": "Hızla yükseliyor",
+   "desc": "Popüler anime serisi 'The Apothecary Diaries' etkisiyle yükselen geleneksel Doğu tıbbı, bitkibilim ve antik saray estetiği akımı.",
+   "why": "TikTok'ta #theapothecarydiaries etiketi en popüler 3. hashtag olarak öne çıktı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Karakter illüstrasyonları ve botanik eczacı motifleri içeren metal kitap ayracı, emaye yaka iğneleri veya bitki çayı sak",
+   "product_keywords": [
+    {
+     "keyword": "apothecary anime enamel pin",
+     "label": "eczacı anime emaye iğne"
+    },
+    {
+     "keyword": "vintage botanical bookmark",
+     "label": "vintage botanik kitap ayracı"
+    }
+   ]
   },
   {
-   "name": "#december1st",
+   "name": "Lunch In My City Yaşam Tarzı",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "desc": "Gençlerin şehirdeki günlük öğle yemeği rutinlerini, paket yemek deneyimlerini ve yerel lezzet keşiflerini estetik sunumlarla paylaştığı kentsel yaşam tarzı trendi.",
+   "why": "TikTok'ta #lunchinmycity etiketi 2. sırada yer alarak yemek ve günlük rutin içeriklerinde viral oldu.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Şehirli çalışanlar ve öğrenciler için şık, minimalist kanvas beslenme çantaları (lunch tote) ve taşınabilir çatal-bıçak ",
+   "product_keywords": [
+    {
+     "keyword": "aesthetic lunch tote bag",
+     "label": "estetik kanvas yemek çantası"
+    },
+    {
+     "keyword": "insulated bento bag",
+     "label": "ısı yalıtımlı bento çantası"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-04T22:14+00:00",
+ "trends_updated_at": "2026-12-05T05:00+00:00",
  "products": [
   {
    "name": "Evcil hayvan portresi",
@@ -166,20 +193,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-04T22:14+00:00"
+ "generated_at": "2026-12-05T05:00+00:00"
 }

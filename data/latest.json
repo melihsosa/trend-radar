@@ -3,87 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Spotify Wrapped",
-   "heat": "Zirvede",
-   "desc": "Kullanıcıların yıl boyunca dinlediği müzik verilerini renkli grafikler ve istatistiklerle kutladığı viral yıl sonu kültürü.",
-   "why": "TikTok trend listesinde '#spotifywrapped' 1. sırada ve '#wrapped' 3. sırada yer alıyor.",
+   "name": "#spotifywrapped",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Kişiye özel dinleme istatistikleri veya favori şarkı listesini içeren Spotify Wrapped tarzı akrilik plak ya da alışveriş",
-   "product_keywords": [
-    {
-     "keyword": "spotify wrapped receipt poster",
-     "label": "spotify wrapped makbuz posteri"
-    },
-    {
-     "keyword": "custom spotify acrylic plaque",
-     "label": "özel spotify akrilik plak"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Lunch in My City",
-   "heat": "Hızla yükseliyor",
-   "desc": "Şehirlerdeki öğle yemeği mekanlarını, pratik paket yemek kültürünü ve şık ofis/sokak atıştırmalıklarını sergileyen kentsel yemek akımı.",
-   "why": "TikTok'ta '#lunchinmycity' etiketi 2. sıraya yerleşerek yüksek izlenme ve içerik üretimi yakaladı.",
+   "name": "#lunchinmycity",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
     "TikTok"
    ],
-   "idea": "Şehir estetiğine uygun minimalist kanvas beslenme çantası (lunch tote) veya su geçirmez tasarım yemek taşıma çantaları.",
-   "product_keywords": [
-    {
-     "keyword": "aesthetic lunch tote bag",
-     "label": "estetik bez öğle yemeği çantası"
-    },
-    {
-     "keyword": "canvas insulated lunch bag",
-     "label": "kanvas termal yemek çantası"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Y2K Rom-Com Nostaljisi (How to Lose a Guy in 10 Days)",
-   "heat": "Yeni çıktı",
-   "desc": "2000'lerin ikonik romantik komedilerine ve Andie Anderson sarı elbise estetiğine duyulan nostaljik hayranlık.",
-   "why": "Kate Hudson'ın devam filmi açıklamasıyla Google yükselen aramalara girmesi ve Z kuşağında filmin yeniden gündeme gelmesi.",
+   "name": "#wrapped",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Filmdeki ikonik replikleri ('Frost Yourself', 'How to Lose a Guy') veya sarı elbise illüstrasyonunu içeren vintage tişör",
-   "product_keywords": [
-    {
-     "keyword": "how to lose a guy in 10 days shirt",
-     "label": "romantik komedi baskılı tişört"
-    },
-    {
-     "keyword": "frost yourself vintage tote bag",
-     "label": "frost yourself bez çanta"
-    }
-   ]
-  },
-  {
-   "name": "Delisted Games & Dijital Oyun Nostaljisi",
-   "heat": "Yeni çıktı",
-   "desc": "Dijital mağazalardan kaldırılan ve sunucuları kapatılan video oyunlarını anma ve fiziksel retro oyun mirasını yaşatma hareketi.",
-   "why": "Google'da 'delisted games' aramasının sunucu kapatma haberleriyle ani çıkış yapması.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Kapatılan veya retro oyunların görsel arşivlerinden oluşan duvar posterleri ve nostaljik mini oyun kasedi şeklinde anaht",
-   "product_keywords": [
-    {
-     "keyword": "retro gaming poster",
-     "label": "retro oyun posteri"
-    },
-    {
-     "keyword": "game cartridge keychain",
-     "label": "oyun kasedi anahtarlık"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-06T04:42+00:00",
+ "trends_updated_at": "2026-12-06T14:49+00:00",
  "products": [
   {
    "name": "Kokulu mum",
@@ -220,13 +173,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-06T13:47+00:00"
+ "generated_at": "2026-12-06T14:49+00:00"
 }

@@ -3,67 +3,87 @@
  "sample": false,
  "trends": [
   {
-   "name": "Spotify Wrapped Estetiği",
+   "name": "Spotify Wrapped",
    "heat": "Zirvede",
-   "desc": "Kullanıcıların yıllık müzik dinleme özetlerini, favori sanatçılarını ve dinleme fişlerini kişiselleştirilmiş grafikler halinde sergilediği viral akım.",
-   "why": "TikTok trend etiketlerinde #spotifywrapped 1. sırada ve #wrapped 3. sırada yer alarak en üst sıraya yerleşti.",
+   "desc": "Kullanıcıların yıl boyunca dinlediği müzik verilerini renkli grafikler ve istatistiklerle kutladığı viral yıl sonu kültürü.",
+   "why": "TikTok trend listesinde '#spotifywrapped' 1. sırada ve '#wrapped' 3. sırada yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Kişiye özel dinleme istatistiklerini içeren akrilik müzik plaketleri veya alışveriş fişi formatında kişiselleştirilmiş W",
+   "idea": "Kişiye özel dinleme istatistikleri veya favori şarkı listesini içeren Spotify Wrapped tarzı akrilik plak ya da alışveriş",
    "product_keywords": [
     {
      "keyword": "spotify wrapped receipt poster",
-     "label": "spotify wrapped fiş posteri"
+     "label": "spotify wrapped makbuz posteri"
     },
     {
-     "keyword": "custom acrylic music plaque",
-     "label": "kişiye özel akrilik müzik plağı"
+     "keyword": "custom spotify acrylic plaque",
+     "label": "özel spotify akrilik plak"
     }
    ]
   },
   {
-   "name": "Rockefeller Center Yılbaşı Teması",
+   "name": "Lunch in My City",
    "heat": "Hızla yükseliyor",
-   "desc": "New York'taki ikonik Rockefeller Center çam ağacının yakılmasıyla birlikte tetiklenen klasik Amerikan kış ve Noel nostaljisi.",
-   "why": "Google yükselen aramalarda 'rockefeller center' ağaç ışıklandırma töreniyle birlikte yüksek arama hacmine ulaştı.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Rockefeller Center ve New York kış manzarası illüstrasyonlu porselen/ahşap yılbaşı ağacı süsleri ve hatıra hediyelikleri",
-   "product_keywords": [
-    {
-     "keyword": "rockefeller center christmas ornament",
-     "label": "rockefeller center yılbaşı süsü"
-    },
-    {
-     "keyword": "nyc holiday tree decor",
-     "label": "new york temalı yılbaşı dekoru"
-    }
-   ]
-  },
-  {
-   "name": "Lunch In My City",
-   "heat": "Yükseliyor",
-   "desc": "Şehir hayatında öğle yemeği molalarını, yerel mekanları ve estetik paketli öğle yemeklerini paylaşma trendi.",
-   "why": "TikTok'ta #lunchinmycity etiketi en popüler 2. sırada yer alarak yükseliş gösterdi.",
+   "desc": "Şehirlerdeki öğle yemeği mekanlarını, pratik paket yemek kültürünü ve şık ofis/sokak atıştırmalıklarını sergileyen kentsel yemek akımı.",
+   "why": "TikTok'ta '#lunchinmycity' etiketi 2. sıraya yerleşerek yüksek izlenme ve içerik üretimi yakaladı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Şık, minimalist ve yeniden kullanılabilir estetik kanvas yemek taşıma çantaları ve kişiselleştirilebilir bento çantaları",
+   "idea": "Şehir estetiğine uygun minimalist kanvas beslenme çantası (lunch tote) veya su geçirmez tasarım yemek taşıma çantaları.",
    "product_keywords": [
     {
-     "keyword": "aesthetic canvas lunch bag",
-     "label": "estetik kanvas öğle yemeği çantası"
+     "keyword": "aesthetic lunch tote bag",
+     "label": "estetik bez öğle yemeği çantası"
     },
     {
-     "keyword": "insulated lunch tote",
-     "label": "yalıtımlı yemek taşıma çantası"
+     "keyword": "canvas insulated lunch bag",
+     "label": "kanvas termal yemek çantası"
+    }
+   ]
+  },
+  {
+   "name": "Y2K Rom-Com Nostaljisi (How to Lose a Guy in 10 Days)",
+   "heat": "Yeni çıktı",
+   "desc": "2000'lerin ikonik romantik komedilerine ve Andie Anderson sarı elbise estetiğine duyulan nostaljik hayranlık.",
+   "why": "Kate Hudson'ın devam filmi açıklamasıyla Google yükselen aramalara girmesi ve Z kuşağında filmin yeniden gündeme gelmesi.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Filmdeki ikonik replikleri ('Frost Yourself', 'How to Lose a Guy') veya sarı elbise illüstrasyonunu içeren vintage tişör",
+   "product_keywords": [
+    {
+     "keyword": "how to lose a guy in 10 days shirt",
+     "label": "romantik komedi baskılı tişört"
+    },
+    {
+     "keyword": "frost yourself vintage tote bag",
+     "label": "frost yourself bez çanta"
+    }
+   ]
+  },
+  {
+   "name": "Delisted Games & Dijital Oyun Nostaljisi",
+   "heat": "Yeni çıktı",
+   "desc": "Dijital mağazalardan kaldırılan ve sunucuları kapatılan video oyunlarını anma ve fiziksel retro oyun mirasını yaşatma hareketi.",
+   "why": "Google'da 'delisted games' aramasının sunucu kapatma haberleriyle ani çıkış yapması.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Kapatılan veya retro oyunların görsel arşivlerinden oluşan duvar posterleri ve nostaljik mini oyun kasedi şeklinde anaht",
+   "product_keywords": [
+    {
+     "keyword": "retro gaming poster",
+     "label": "retro oyun posteri"
+    },
+    {
+     "keyword": "game cartridge keychain",
+     "label": "oyun kasedi anahtarlık"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-05T22:04+00:00",
+ "trends_updated_at": "2026-12-06T04:42+00:00",
  "products": [
   {
    "name": "Kokulu mum",
@@ -201,12 +221,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-05T22:04+00:00"
+ "generated_at": "2026-12-06T04:42+00:00"
 }

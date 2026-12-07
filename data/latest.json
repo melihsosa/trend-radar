@@ -3,40 +3,47 @@
  "sample": false,
  "trends": [
   {
-   "name": "#spotifywrapped",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Spotify Wrapped",
+   "heat": "Zirvede",
+   "desc": "Kullanıcıların yıl boyunca dinledikleri müzik istatistiklerini ve özetlerini sosyal medyada paylaştığı popüler dijital akım.",
+   "why": "TikTok popüler etiketler listesinde #spotifywrapped 1. sırada, #wrapped ise 3. sırada yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Kişiye özel dinleme istatistikleri ve en çok dinlenen şarkılar temalı akrilik müzik plaketleri veya hatıra posterleri.",
+   "product_keywords": [
+    {
+     "keyword": "custom spotify wrapped poster",
+     "label": "özel spotify wrapped posteri"
+    },
+    {
+     "keyword": "spotify wrapped acrylic plaque",
+     "label": "spotify wrapped akrilik plaket"
+    }
+   ]
   },
   {
-   "name": "#lunchinmycity",
+   "name": "Lunch In My City",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "desc": "Şehirdeki estetik öğle yemeği mekanlarını, mola rutinlerini ve günlük yemek deneyimlerini sergileyen genç yaşam tarzı akımı.",
+   "why": "TikTok'ta #lunchinmycity etiketi popülerlik sıralamasında 2. sırada bulunuyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
-  },
-  {
-   "name": "#wrapped",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Günlük öğle yemeği taşımaya uygun estetik bez tote çantalar veya şık tasarımlı yalıtımlı beslenme çantaları.",
+   "product_keywords": [
+    {
+     "keyword": "aesthetic lunch bag",
+     "label": "estetik beslenme çantası"
+    },
+    {
+     "keyword": "canvas lunch tote",
+     "label": "kanvas öğle yemeği tote çantası"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-07T04:59+00:00",
+ "trends_updated_at": "2026-12-07T17:47+00:00",
  "products": [
   {
    "name": "Kokulu mum",
@@ -173,13 +180,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 2
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-07T15:55+00:00"
+ "generated_at": "2026-12-07T17:47+00:00"
 }

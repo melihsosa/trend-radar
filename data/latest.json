@@ -3,67 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Spotify Wrapped Estetiği",
-   "heat": "Zirvede",
-   "desc": "Yıl sonu müzik dinleme alışkanlıklarını grafikler, makbuzlar ve kişiselleştirilmiş kartlar halinde paylaşma akımı.",
-   "why": "TikTok trend hashtag listesinde #spotifywrapped 2. sırada yer alıyor.",
+   "name": "#lunchinmycity",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Kişiye özel müzik istatistikleri ve favori şarkı listesini içeren akrilik müzik plaketi veya termal fiş tasarımlı baskıl",
-   "product_keywords": [
-    {
-     "keyword": "custom music plaque",
-     "label": "Özel tasarım müzik plağı"
-    },
-    {
-     "keyword": "music receipt print",
-     "label": "Müzik fişi baskısı"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Vlogmas / Yılbaşı İçerik Üretimi",
-   "heat": "Zirvede",
-   "desc": "Aralık ayı boyunca her gün vlog, geri sayım ve samimi kış/tatil ritüellerinin paylaşıldığı geleneksel kış akımı.",
-   "why": "TikTok trend hashtag listesinde #vlogmas 3. sırada yer alıyor.",
+   "name": "#spotifywrapped",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
     "TikTok"
    ],
-   "idea": "Vlogmas ve tatil dönemi için günlük planlayıcı defterler, dijital içerik takvimleri veya cozy kış temalı sticker setleri",
-   "product_keywords": [
-    {
-     "keyword": "vlogmas planner",
-     "label": "Vlogmas planlayıcı ajanda"
-    },
-    {
-     "keyword": "christmas aesthetic stickers",
-     "label": "Yılbaşı estetik çıkartmaları"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Lunch In My City / Estetik Şehir Öğle Yemeği",
-   "heat": "Hızla yükseliyor",
-   "desc": "Şehirdeki yerel restoranları keşfetme, estetik öğle yemeği kutuları ve çalışanların yemek molası rutinlerini paylaşma hareketi.",
-   "why": "TikTok trend hashtag listesinde #lunchinmycity 1. sırada yer alıyor.",
+   "name": "#vlogmas",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
    "sources": [
     "TikTok"
    ],
-   "idea": "Şık, minimalist ve yalıtımlı kanvas beslenme çantaları (lunch tote) veya tekrar kullanılabilir estetik çatal-bıçak kılıf",
-   "product_keywords": [
-    {
-     "keyword": "canvas lunch tote",
-     "label": "Kanvas beslenme çantası"
-    },
-    {
-     "keyword": "aesthetic lunch bag",
-     "label": "Estetik öğle yemeği çantası"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-09T02:59+00:00",
+ "trends_updated_at": "2026-12-09T15:59+00:00",
  "products": [
   {
    "name": "Kokulu mum",
@@ -200,13 +173,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-09T02:59+00:00"
+ "generated_at": "2026-12-09T15:59+00:00"
 }

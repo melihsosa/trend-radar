@@ -3,40 +3,107 @@
  "sample": false,
  "trends": [
   {
-   "name": "#lunchinmycity",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Spotify Wrapped Estetiği",
+   "heat": "Zirvede",
+   "desc": "Kişisel müzik dinleme istatistiklerinin, renkli infografik kartlarının ve müzik zevki özetlerinin sosyal medyada paylaşıldığı viral yıl sonu akımı.",
+   "why": "TikTok'ta #spotifywrapped ve #wrapped etiketlerinin trend listesinde 1 ve 3. sıralarda yer alması.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Kişiselleştirilmiş Spotify Wrapped tasarımında şeffaf akrilik müzik plaketleri veya retro termal fiş şeklinde basılmış f",
+   "product_keywords": [
+    {
+     "keyword": "spotify wrapped acrylic plaque",
+     "label": "akrilik müzik plağı"
+    },
+    {
+     "keyword": "custom music receipt print",
+     "label": "kişiye özel müzik fişi baskısı"
+    }
+   ]
   },
   {
-   "name": "#spotifywrapped",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "GTA 6 & Retro Zırhlı Araç Kültürü",
+   "heat": "Hızla yükseliyor",
+   "desc": "GTA 6 beklentisiyle birlikte öne çıkan zırhlı arabalar, 80'ler retro Vice City estetiği ve sokak yarışı temalı oyuncu merakı.",
+   "why": "Google'da 'bulletproof car gta 6' aramasının hızla yükselenler arasına girmesi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Vice City ve retro zırhlı araç grafikli RGB aydınlatmalı masa matları ve metal anahtarlıklar.",
+   "product_keywords": [
+    {
+     "keyword": "gta 6 desk mat",
+     "label": "oyuncu masa matı"
+    },
+    {
+     "keyword": "retro muscle car keychain",
+     "label": "retro metal araç anahtarlığı"
+    }
+   ]
   },
   {
-   "name": "#vlogmas",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "name": "KOTOR Nostaljik Bilim Kurgu Akımı",
+   "heat": "Yeni çıktı",
+   "desc": "Star Wars Knights of the Old Republic remake sızıntılarıyla yeniden canlanan 2000'ler retro RPG ve karanlık taraf/aydınlık taraf bilim kurgu estetiği.",
+   "why": "Google'da 'kotor remake' sorgusunun sızıntı haberleriyle birlikte hızla yükselişe geçmesi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "KOTOR temalı el yapımı reçine mekanik klavye tuşları (artisan keycaps) ve minimalist Sith/Jedi posterleri.",
+   "product_keywords": [
+    {
+     "keyword": "star wars artisan keycap",
+     "label": "özel mekanik klavye tuşu"
+    },
+    {
+     "keyword": "kotor poster print",
+     "label": "retro bilim kurgu posteri"
+    }
+   ]
+  },
+  {
+   "name": "Frosty Blue Ombré Saç ve Y2K Punk Akımı",
+   "heat": "Yükseliyor",
+   "desc": "Gençler arasında viral olan elektrik mavisi ombré saç tonları, buz mavisi detaylar ve cesur 2000'ler punk sokak stili.",
+   "why": "Google'da North West'in mavi ombré saç dönüşümü haberlerinin trend olması.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Kolay takılıp çıkarılabilen klipsli mavi ombré sentetik saç tutamları ve Y2K tarzı saç kelepçeleri.",
+   "product_keywords": [
+    {
+     "keyword": "blue ombre hair clip in",
+     "label": "mavi çıtçıt saç tutamı"
+    },
+    {
+     "keyword": "y2k hair clips accessories",
+     "label": "y2k saç tokası seti"
+    }
+   ]
+  },
+  {
+   "name": "Cruise Kabin & Seyahat Kişiselleştirme",
+   "heat": "Yükseliyor",
+   "desc": "Gemi tatillerinde kamaraları kişiselleştirmek ve grup gezilerini eğlenceli hale getirmek için kullanılan seyahat süsleme kültürü.",
+   "why": "Google aramalarında 'cruise' kelimesinin yeni Karayipler rotaları duyurusuyla yükselmesi.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Gemi kabin kapılarına özel kişiselleştirilebilir manyetik kapı süsleri ve kart askı aparatları.",
+   "product_keywords": [
+    {
+     "keyword": "cruise door magnet personalized",
+     "label": "kişiye özel gemi kapı mıknatısı"
+    },
+    {
+     "keyword": "cruise lanyard set",
+     "label": "kruvaziyer kart boyun askılığı"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-09T15:59+00:00",
+ "trends_updated_at": "2026-12-10T07:13+00:00",
  "products": [
   {
    "name": "Kokulu mum",
@@ -166,20 +233,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 5
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-09T18:10+00:00"
+ "generated_at": "2026-12-10T07:13+00:00"
 }

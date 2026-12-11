@@ -3,107 +3,87 @@
  "sample": false,
  "trends": [
   {
-   "name": "Spotify Wrapped Estetiği",
+   "name": "Spotify Wrapped & Kişiselleştirilmiş Müzik Grafikleri",
    "heat": "Zirvede",
-   "desc": "Kişisel müzik dinleme istatistiklerinin, renkli infografik kartlarının ve müzik zevki özetlerinin sosyal medyada paylaşıldığı viral yıl sonu akımı.",
-   "why": "TikTok'ta #spotifywrapped ve #wrapped etiketlerinin trend listesinde 1 ve 3. sıralarda yer alması.",
+   "desc": "Kullanıcıların yıllık müzik dinleme alışkanlıklarını, en çok dinledikleri sanatçıları ve şarkı listelerini görsel bir kimlik olarak paylaşma akımı.",
+   "why": "TikTok trend listesinde 1, 2 ve 3. sıraların tamamını 'spotifywrapped', 'spotifywrapped2026' ve 'wrapped' etiketleri domine etmiş durumda.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Kişiselleştirilmiş Spotify Wrapped tasarımında şeffaf akrilik müzik plaketleri veya retro termal fiş şeklinde basılmış f",
+   "idea": "Kişiye özel tasarlanan akrilik/pleksi 'Wrapped' şarkı plaketleri, Spotify dinleme fişi (receipt) şeklinde duvar posterle",
    "product_keywords": [
     {
-     "keyword": "spotify wrapped acrylic plaque",
-     "label": "akrilik müzik plağı"
+     "keyword": "custom spotify plaque",
+     "label": "kişiye özel spotify plaketi"
     },
     {
-     "keyword": "custom music receipt print",
-     "label": "kişiye özel müzik fişi baskısı"
+     "keyword": "spotify wrapped receipt print",
+     "label": "spotify wrapped makbuz posteri"
     }
    ]
   },
   {
-   "name": "GTA 6 & Retro Zırhlı Araç Kültürü",
-   "heat": "Hızla yükseliyor",
-   "desc": "GTA 6 beklentisiyle birlikte öne çıkan zırhlı arabalar, 80'ler retro Vice City estetiği ve sokak yarışı temalı oyuncu merakı.",
-   "why": "Google'da 'bulletproof car gta 6' aramasının hızla yükselenler arasına girmesi.",
+   "name": "Seinfeld & Larry David Sitcom Nostaljisi",
+   "heat": "Yükseliyor",
+   "desc": "90'lar ve 2000'ler kült sitcom mizahının, ironik repliklerin ve Larry David / Seinfeld estetiğinin yeniden popülerlik kazanması.",
+   "why": "Google yükselen aramalarda hem 'larry david' hem de 'seinfeld' aramaları eş zamanlı olarak yüksek hacimle listeye girdi.",
    "sources": [
     "Google"
    ],
-   "idea": "Vice City ve retro zırhlı araç grafikli RGB aydınlatmalı masa matları ve metal anahtarlıklar.",
+   "idea": "İkonik repliklerin ('Master of my domain', 'Pretty good') yer aldığı vintage tipografik kupalar, kanvas çantalar ve retr",
    "product_keywords": [
     {
-     "keyword": "gta 6 desk mat",
-     "label": "oyuncu masa matı"
+     "keyword": "seinfeld quote mug",
+     "label": "seinfeld replikli kupa"
     },
     {
-     "keyword": "retro muscle car keychain",
-     "label": "retro metal araç anahtarlığı"
+     "keyword": "larry david vintage shirt",
+     "label": "vintage larry david tişörtü"
     }
    ]
   },
   {
-   "name": "KOTOR Nostaljik Bilim Kurgu Akımı",
+   "name": "Metro Post-Apokaliptik & Sığınak Estetiği",
    "heat": "Yeni çıktı",
-   "desc": "Star Wars Knights of the Old Republic remake sızıntılarıyla yeniden canlanan 2000'ler retro RPG ve karanlık taraf/aydınlık taraf bilim kurgu estetiği.",
-   "why": "Google'da 'kotor remake' sorgusunun sızıntı haberleriyle birlikte hızla yükselişe geçmesi.",
+   "desc": "Karanlık, distopik yeraltı tünelleri ve nükleer kış temalı askeri-endüstriyel hayatta kalma teması.",
+   "why": "Google trendlerinde 'metro 2039' oyun duyurusuyla birlikte arama hacmi hızla artış gösterdi.",
    "sources": [
     "Google"
    ],
-   "idea": "KOTOR temalı el yapımı reçine mekanik klavye tuşları (artisan keycaps) ve minimalist Sith/Jedi posterleri.",
+   "idea": "Eskitme metal tabela dekorları, post-apokaliptik nakışlı sırt çantası armaları (patch) ve retro metro haritası çizimleri",
    "product_keywords": [
     {
-     "keyword": "star wars artisan keycap",
-     "label": "özel mekanik klavye tuşu"
+     "keyword": "post apocalyptic embroidered patch",
+     "label": "post apokaliptik kumaş arma"
     },
     {
-     "keyword": "kotor poster print",
-     "label": "retro bilim kurgu posteri"
+     "keyword": "metro map metal sign",
+     "label": "metro haritası metal levha"
     }
    ]
   },
   {
-   "name": "Frosty Blue Ombré Saç ve Y2K Punk Akımı",
-   "heat": "Yükseliyor",
-   "desc": "Gençler arasında viral olan elektrik mavisi ombré saç tonları, buz mavisi detaylar ve cesur 2000'ler punk sokak stili.",
-   "why": "Google'da North West'in mavi ombré saç dönüşümü haberlerinin trend olması.",
+   "name": "Retro Tomb Raider & 90'lar Low-Poly Gaming",
+   "heat": "Yeni çıktı",
+   "desc": "90'ların klasik video oyun estetiğine, düşük poligonlu (low-poly) retro karakter tasarımlarına yönelik nostaljik ilgi.",
+   "why": "Google'da Crystal Dynamics ve klasik Tomb Raider serisinin yeniden çıkışıyla ilgili aramalar 2000+ hacme ulaştı.",
    "sources": [
     "Google"
    ],
-   "idea": "Kolay takılıp çıkarılabilen klipsli mavi ombré sentetik saç tutamları ve Y2K tarzı saç kelepçeleri.",
+   "idea": "90'lar retro Lara Croft ve low-poly oyun grafikleri temalı su geçirmez vinil çıkartmalar ve nostaljik masa matları.",
    "product_keywords": [
     {
-     "keyword": "blue ombre hair clip in",
-     "label": "mavi çıtçıt saç tutamı"
+     "keyword": "retro gaming stickers",
+     "label": "retro oyun çıkartmaları"
     },
     {
-     "keyword": "y2k hair clips accessories",
-     "label": "y2k saç tokası seti"
-    }
-   ]
-  },
-  {
-   "name": "Cruise Kabin & Seyahat Kişiselleştirme",
-   "heat": "Yükseliyor",
-   "desc": "Gemi tatillerinde kamaraları kişiselleştirmek ve grup gezilerini eğlenceli hale getirmek için kullanılan seyahat süsleme kültürü.",
-   "why": "Google aramalarında 'cruise' kelimesinin yeni Karayipler rotaları duyurusuyla yükselmesi.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Gemi kabin kapılarına özel kişiselleştirilebilir manyetik kapı süsleri ve kart askı aparatları.",
-   "product_keywords": [
-    {
-     "keyword": "cruise door magnet personalized",
-     "label": "kişiye özel gemi kapı mıknatısı"
-    },
-    {
-     "keyword": "cruise lanyard set",
-     "label": "kruvaziyer kart boyun askılığı"
+     "keyword": "low poly aesthetic desk mat",
+     "label": "low poly estetik masa matı"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-10T07:13+00:00",
+ "trends_updated_at": "2026-12-11T02:09+00:00",
  "products": [
   {
    "name": "Evcil hayvan portresi",
@@ -348,7 +328,7 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
@@ -356,12 +336,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 5
+   "count": 4
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-10T19:57+00:00"
+ "generated_at": "2026-12-11T02:09+00:00"
 }

@@ -3,87 +3,27 @@
  "sample": false,
  "trends": [
   {
-   "name": "Spotify Wrapped & Kişiselleştirilmiş Müzik Grafikleri",
-   "heat": "Zirvede",
-   "desc": "Kullanıcıların yıllık müzik dinleme alışkanlıklarını, en çok dinledikleri sanatçıları ve şarkı listelerini görsel bir kimlik olarak paylaşma akımı.",
-   "why": "TikTok trend listesinde 1, 2 ve 3. sıraların tamamını 'spotifywrapped', 'spotifywrapped2026' ve 'wrapped' etiketleri domine etmiş durumda.",
+   "name": "I Wore A Tie (Kravat Modası)",
+   "heat": "Hızla yükseliyor",
+   "desc": "Kullanıcıların kravat odaklı kombinlerini ve stillerini paylaştığı, Z kuşağının resmi giyim parçalarını sokak stiline uyarladığı viral TikTok akımı.",
+   "why": "TikTok trend listesinde #iworeatie 1. sırada ve #uhiworeatie 3. sırada yer almaktadır.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Kişiye özel tasarlanan akrilik/pleksi 'Wrapped' şarkı plaketleri, Spotify dinleme fişi (receipt) şeklinde duvar posterle",
+   "idea": "Kadın ve genç giyimine uygun vintage ince kravatlar, nakış işlemeli kişiselleştirilebilir kravatlar veya kravat zinciri/",
    "product_keywords": [
     {
-     "keyword": "custom spotify plaque",
-     "label": "kişiye özel spotify plaketi"
+     "keyword": "vintage skinny tie",
+     "label": "vintage ince kravat"
     },
     {
-     "keyword": "spotify wrapped receipt print",
-     "label": "spotify wrapped makbuz posteri"
-    }
-   ]
-  },
-  {
-   "name": "Seinfeld & Larry David Sitcom Nostaljisi",
-   "heat": "Yükseliyor",
-   "desc": "90'lar ve 2000'ler kült sitcom mizahının, ironik repliklerin ve Larry David / Seinfeld estetiğinin yeniden popülerlik kazanması.",
-   "why": "Google yükselen aramalarda hem 'larry david' hem de 'seinfeld' aramaları eş zamanlı olarak yüksek hacimle listeye girdi.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "İkonik repliklerin ('Master of my domain', 'Pretty good') yer aldığı vintage tipografik kupalar, kanvas çantalar ve retr",
-   "product_keywords": [
-    {
-     "keyword": "seinfeld quote mug",
-     "label": "seinfeld replikli kupa"
-    },
-    {
-     "keyword": "larry david vintage shirt",
-     "label": "vintage larry david tişörtü"
-    }
-   ]
-  },
-  {
-   "name": "Metro Post-Apokaliptik & Sığınak Estetiği",
-   "heat": "Yeni çıktı",
-   "desc": "Karanlık, distopik yeraltı tünelleri ve nükleer kış temalı askeri-endüstriyel hayatta kalma teması.",
-   "why": "Google trendlerinde 'metro 2039' oyun duyurusuyla birlikte arama hacmi hızla artış gösterdi.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Eskitme metal tabela dekorları, post-apokaliptik nakışlı sırt çantası armaları (patch) ve retro metro haritası çizimleri",
-   "product_keywords": [
-    {
-     "keyword": "post apocalyptic embroidered patch",
-     "label": "post apokaliptik kumaş arma"
-    },
-    {
-     "keyword": "metro map metal sign",
-     "label": "metro haritası metal levha"
-    }
-   ]
-  },
-  {
-   "name": "Retro Tomb Raider & 90'lar Low-Poly Gaming",
-   "heat": "Yeni çıktı",
-   "desc": "90'ların klasik video oyun estetiğine, düşük poligonlu (low-poly) retro karakter tasarımlarına yönelik nostaljik ilgi.",
-   "why": "Google'da Crystal Dynamics ve klasik Tomb Raider serisinin yeniden çıkışıyla ilgili aramalar 2000+ hacme ulaştı.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "90'lar retro Lara Croft ve low-poly oyun grafikleri temalı su geçirmez vinil çıkartmalar ve nostaljik masa matları.",
-   "product_keywords": [
-    {
-     "keyword": "retro gaming stickers",
-     "label": "retro oyun çıkartmaları"
-    },
-    {
-     "keyword": "low poly aesthetic desk mat",
-     "label": "low poly estetik masa matı"
+     "keyword": "aesthetic tie chain",
+     "label": "estetik kravat zinciri"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-11T02:09+00:00",
+ "trends_updated_at": "2026-12-11T18:49+00:00",
  "products": [
   {
    "name": "Evcil hayvan portresi",
@@ -336,12 +276,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 4
+   "count": 1
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-11T02:09+00:00"
+ "generated_at": "2026-12-11T18:49+00:00"
 }

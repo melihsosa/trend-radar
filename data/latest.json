@@ -3,27 +3,47 @@
  "sample": false,
  "trends": [
   {
-   "name": "I Wore A Tie (Kravat Modası)",
-   "heat": "Hızla yükseliyor",
-   "desc": "Kullanıcıların kravat odaklı kombinlerini ve stillerini paylaştığı, Z kuşağının resmi giyim parçalarını sokak stiline uyarladığı viral TikTok akımı.",
-   "why": "TikTok trend listesinde #iworeatie 1. sırada ve #uhiworeatie 3. sırada yer almaktadır.",
+   "name": "Just Go Live / Yayıncı Kültürü",
+   "heat": "Yükseliyor",
+   "desc": "İçerik üreticilerinin ve butik satıcıların anlık etkileşim ve canlı yayın üzerinden satış/topluluk kurma odağını yansıtan yayıncılık akımı.",
+   "why": "TikTok Creative Center verilerinde #justgolive etiketi 2. sırada yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Kadın ve genç giyimine uygun vintage ince kravatlar, nakış işlemeli kişiselleştirilebilir kravatlar veya kravat zinciri/",
+   "idea": "Canlı yayın yapan satıcılar ve yayıncılar için akrilik/neon masaüstü 'On Air' veya 'Live' ışıklı dekor tabelası.",
    "product_keywords": [
     {
-     "keyword": "vintage skinny tie",
-     "label": "vintage ince kravat"
+     "keyword": "on air led sign",
+     "label": "on air led tabela"
     },
     {
-     "keyword": "aesthetic tie chain",
-     "label": "estetik kravat zinciri"
+     "keyword": "live stream desk setup",
+     "label": "canlı yayın masa dekoru"
+    }
+   ]
+  },
+  {
+   "name": "Shop With Confidence / Güvenli Paketleme",
+   "heat": "Yeni çıktı",
+   "desc": "Küçük işletmelerin ve butiklerin alıcılara güven vermek adına kullandığı şeffaf paketleme, orijinallik etiketi ve kalite mührü estetiği.",
+   "why": "TikTok trend hashtag listesinde #shopwithconfidence etiketi 3. sırada yer alıyor.",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "Küçük işletmeler için sipariş kutularına özel tasarlanmış holografik güvenlik mühürleri ve şık teşekkür kartı setleri.",
+   "product_keywords": [
+    {
+     "keyword": "holographic packaging stickers",
+     "label": "holografik paketleme etiketi"
+    },
+    {
+     "keyword": "small business seal labels",
+     "label": "küçük işletme güven mührü"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-11T18:49+00:00",
+ "trends_updated_at": "2026-12-12T10:50+00:00",
  "products": [
   {
    "name": "Evcil hayvan portresi",
@@ -207,12 +227,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 7
   }
  },
- "generated_at": "2026-12-11T21:10+00:00"
+ "generated_at": "2026-12-12T10:50+00:00"
 }

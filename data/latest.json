@@ -3,47 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "Just Go Live / Yayıncı Kültürü",
+   "name": "Punch The Monkey Anma & Peluş Akımı",
    "heat": "Yükseliyor",
-   "desc": "İçerik üreticilerinin ve butik satıcıların anlık etkileşim ve canlı yayın üzerinden satış/topluluk kurma odağını yansıtan yayıncılık akımı.",
-   "why": "TikTok Creative Center verilerinde #justgolive etiketi 2. sırada yer alıyor.",
+   "desc": "Annesi tarafından terk edildikten sonra peluş oyuncağına sarılmasıyla viral olan maymun Punch'ın vefatı sonrası oluşan duygusal anma ve destek akımı.",
+   "why": "Google trendlerinde 'muerte' sorgusu altında Punch the monkey haberlerinin yoğun aranmasıyla tespit edildi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "Canlı yayın yapan satıcılar ve yayıncılar için akrilik/neon masaüstü 'On Air' veya 'Live' ışıklı dekor tabelası.",
+   "idea": "Punch'ı ve sarıldığı peluş oyuncağı resmeden özel tasarım mineli rozetler (enamel pin), hatıra sticker setleri veya benz",
    "product_keywords": [
     {
-     "keyword": "on air led sign",
-     "label": "on air led tabela"
+     "keyword": "punch monkey pin",
+     "label": "punch maymun yaka iğnesi"
     },
     {
-     "keyword": "live stream desk setup",
-     "label": "canlı yayın masa dekoru"
+     "keyword": "viral monkey plushie",
+     "label": "viral maymun peluşu"
     }
    ]
   },
   {
-   "name": "Shop With Confidence / Güvenli Paketleme",
-   "heat": "Yeni çıktı",
-   "desc": "Küçük işletmelerin ve butiklerin alıcılara güven vermek adına kullandığı şeffaf paketleme, orijinallik etiketi ve kalite mührü estetiği.",
-   "why": "TikTok trend hashtag listesinde #shopwithconfidence etiketi 3. sırada yer alıyor.",
+   "name": "TikTok Canlı Yayın Satıcı Setleri",
+   "heat": "Hızla yükseliyor",
+   "desc": "TikTok'ta canlı yayında doğrudan satış yapan küçük işletmelerin ve butiklerin oluşturduğu interaktif e-ticaret hareketi.",
+   "why": "TikTok etiketlerinde '#justgolive' birinci, e-ticaret odaklı '#shopwithconfidence' ikinci sırada yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Küçük işletmeler için sipariş kutularına özel tasarlanmış holografik güvenlik mühürleri ve şık teşekkür kartı setleri.",
+   "idea": "Canlı yayın satıcıları için kişiselleştirilmiş akrilik 'Canlı Yayındayız' masa standları ve yeniden kullanılabilir sipar",
    "product_keywords": [
     {
-     "keyword": "holographic packaging stickers",
-     "label": "holografik paketleme etiketi"
+     "keyword": "live sale acrylic sign",
+     "label": "canlı satış akrilik tabela"
     },
     {
-     "keyword": "small business seal labels",
-     "label": "küçük işletme güven mührü"
+     "keyword": "tiktok live number tags",
+     "label": "canlı yayın numara kartları"
+    }
+   ]
+  },
+  {
+   "name": "The Holiday Film Nostaljisi",
+   "heat": "Yeni çıktı",
+   "desc": "'The Holiday' filmi oyuncularının yeniden konuşulmasıyla canlanan nostaljik kış romantizmi ve İngiliz kır evi (Cottagecore) estetiği.",
+   "why": "Google yükselen aramalarda 'jude law' sorgusunun 'The Holiday' filmi nostaljisiyle viral olmasıyla öne çıktı.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Filmdeki ikonik Rosehill Cottage illüstrasyonunu veya unutulmaz film repliklerini içeren seramik kupalar ve bez çantalar",
+   "product_keywords": [
+    {
+     "keyword": "the holiday movie mug",
+     "label": "the holiday film kupası"
+    },
+    {
+     "keyword": "rosehill cottage tote bag",
+     "label": "rosehill cottage bez çanta"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-12T10:50+00:00",
+ "trends_updated_at": "2026-12-13T03:28+00:00",
  "products": [
   {
    "name": "Kişiye özel kolye",
@@ -273,12 +293,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 9
   }
  },
- "generated_at": "2026-12-12T19:55+00:00"
+ "generated_at": "2026-12-13T03:28+00:00"
 }

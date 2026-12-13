@@ -3,67 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "Punch The Monkey Anma & Peluş Akımı",
-   "heat": "Yükseliyor",
-   "desc": "Annesi tarafından terk edildikten sonra peluş oyuncağına sarılmasıyla viral olan maymun Punch'ın vefatı sonrası oluşan duygusal anma ve destek akımı.",
-   "why": "Google trendlerinde 'muerte' sorgusu altında Punch the monkey haberlerinin yoğun aranmasıyla tespit edildi.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Punch'ı ve sarıldığı peluş oyuncağı resmeden özel tasarım mineli rozetler (enamel pin), hatıra sticker setleri veya benz",
-   "product_keywords": [
-    {
-     "keyword": "punch monkey pin",
-     "label": "punch maymun yaka iğnesi"
-    },
-    {
-     "keyword": "viral monkey plushie",
-     "label": "viral maymun peluşu"
-    }
-   ]
-  },
-  {
-   "name": "TikTok Canlı Yayın Satıcı Setleri",
-   "heat": "Hızla yükseliyor",
-   "desc": "TikTok'ta canlı yayında doğrudan satış yapan küçük işletmelerin ve butiklerin oluşturduğu interaktif e-ticaret hareketi.",
-   "why": "TikTok etiketlerinde '#justgolive' birinci, e-ticaret odaklı '#shopwithconfidence' ikinci sırada yer alıyor.",
+   "name": "Just Go Live / Yayıncı Odası Estetiği",
+   "heat": "Zirvede",
+   "desc": "İçerik üreticilerini tereddüt etmeden canlı yayına geçmeye teşvik eden ve yayıncı masa/oda düzenlerini merkezine alan popüler üretici akımı.",
+   "why": "TikTok'ta '#justgolive' etiketinin 1. sıraya yerleşmesiyle öne çıkıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Canlı yayın satıcıları için kişiselleştirilmiş akrilik 'Canlı Yayındayız' masa standları ve yeniden kullanılabilir sipar",
+   "idea": "Yayıncılar için kamera arkasında kullanılacak 'On Air / Just Go Live' akrilik neon masa lambası veya yayıncı arka plan d",
    "product_keywords": [
     {
-     "keyword": "live sale acrylic sign",
-     "label": "canlı satış akrilik tabela"
+     "keyword": "on air neon sign",
+     "label": "canlı yayın neon tabela"
     },
     {
-     "keyword": "tiktok live number tags",
-     "label": "canlı yayın numara kartları"
+     "keyword": "live stream desk setup decor",
+     "label": "yayıncı masaüstü dekoru"
     }
    ]
   },
   {
-   "name": "The Holiday Film Nostaljisi",
+   "name": "Shop With Confidence / Güvenilir Butik Paketleme",
+   "heat": "Yükseliyor",
+   "desc": "Küçük işletmelerin ve butik satıcıların sipariş hazırlama süreçlerinde müşteri güvenini ve profesyonelliği vurgulayan paketleme akımı.",
+   "why": "TikTok'ta '#shopwithconfidence' etiketinin 2. sırada yükselmesiyle dikkat çekiyor.",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "Küçük işletmelere yönelik estetik paketleme mühürleri, güven ve orijinallik temalı teşekkür kartları ve kutu çıkartma se",
+   "product_keywords": [
+    {
+     "keyword": "small business packaging stickers",
+     "label": "küçük işletme paketleme çıkartması"
+    },
+    {
+     "keyword": "thank you cards for small business",
+     "label": "butik teşekkür kartı"
+    }
+   ]
+  },
+  {
+   "name": "Volleyball Bracket / Turnuva Takip Panoları",
    "heat": "Yeni çıktı",
-   "desc": "'The Holiday' filmi oyuncularının yeniden konuşulmasıyla canlanan nostaljik kış romantizmi ve İngiliz kır evi (Cottagecore) estetiği.",
-   "why": "Google yükselen aramalarda 'jude law' sorgusunun 'The Holiday' filmi nostaljisiyle viral olmasıyla öne çıktı.",
+   "desc": "NCAA ve okul voleybol turnuva sezonuyla beraber taraftarların ve sporcuların maç eşleşmelerini takip edip doldurduğu bracket kültürü.",
+   "why": "Google'da 'volleyball bracket' teriminin hızla yükselen aramalara girmesi.",
    "sources": [
     "Google"
    ],
-   "idea": "Filmdeki ikonik Rosehill Cottage illüstrasyonunu veya unutulmaz film repliklerini içeren seramik kupalar ve bez çantalar",
+   "idea": "Voleybol takımları ve taraftarları için silinebilir (dry-erase) veya indirip yazdırılabilir estetik voleybol turnuva eşl",
    "product_keywords": [
     {
-     "keyword": "the holiday movie mug",
-     "label": "the holiday film kupası"
+     "keyword": "volleyball tournament bracket poster",
+     "label": "voleybol turnuva eşleşme posteri"
     },
     {
-     "keyword": "rosehill cottage tote bag",
-     "label": "rosehill cottage bez çanta"
+     "keyword": "dry erase tournament bracket",
+     "label": "silinebilir turnuva takip panosu"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-13T03:28+00:00",
+ "trends_updated_at": "2026-12-13T20:33+00:00",
  "products": [
   {
    "name": "punch maymun yaka iğnesi",
@@ -323,5 +323,5 @@
    "count": 10
   }
  },
- "generated_at": "2026-12-13T19:20+00:00"
+ "generated_at": "2026-12-13T20:33+00:00"
 }

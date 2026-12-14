@@ -39,163 +39,25 @@
  "trends_updated_at": "2026-12-14T09:15+00:00",
  "products": [
   {
-   "name": "punch maymun yaka iğnesi",
-   "keyword": "punch monkey pin",
-   "origin": "Akım: Punch The Monkey Anma & Peluş Akımı",
-   "change": 100.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    100,
-    89,
-    47
-   ],
-   "stale": false
-  },
-  {
-   "name": "the holiday film kupası",
-   "keyword": "the holiday movie mug",
-   "origin": "Akım: The Holiday Film Nostaljisi",
-   "change": 100.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    31,
-    0,
-    0
-   ],
-   "stale": false
-  },
-  {
-   "name": "Kişiye özel kolye",
-   "keyword": "personalized necklace",
-   "origin": "İzleme listen",
-   "change": 3.7,
-   "spark": [
-    40,
-    41,
-    33,
-    36,
-    35,
-    41,
-    47,
-    43,
-    44,
-    38,
-    44,
-    37,
-    41,
-    36
-   ],
-   "stale": false
-  },
-  {
    "name": "Tığ işi çanta",
    "keyword": "crochet bag",
    "origin": "İzleme listen",
-   "change": 2.4,
+   "change": 2.6,
    "spark": [
     76,
+    73,
     76,
-    72,
-    75,
     77,
     98,
-    100,
-    82,
-    83,
-    83,
-    82,
-    78,
     99,
-    81
-   ],
-   "stale": false
-  },
-  {
-   "name": "viral maymun peluşu",
-   "keyword": "viral monkey plushie",
-   "origin": "Akım: Punch The Monkey Anma & Peluş Akımı",
-   "change": 0.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "stale": false
-  },
-  {
-   "name": "canlı satış akrilik tabela",
-   "keyword": "live sale acrylic sign",
-   "origin": "Akım: TikTok Canlı Yayın Satıcı Setleri",
-   "change": 0.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "stale": false
-  },
-  {
-   "name": "canlı yayın numara kartları",
-   "keyword": "tiktok live number tags",
-   "origin": "Akım: TikTok Canlı Yayın Satıcı Setleri",
-   "change": 0.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    81,
+    82,
+    84,
+    81,
+    79,
+    99,
+    100,
+    70
    ],
    "stale": false
   },
@@ -205,20 +67,43 @@
    "origin": "İzleme listen",
    "change": -1.0,
    "spark": [
-    41,
     42,
-    41,
     40,
+    41,
     35,
     46,
-    47,
+    48,
+    43,
     43,
     42,
+    39,
+    41,
+    46,
+    46,
+    35
+   ],
+   "stale": false
+  },
+  {
+   "name": "Kişiye özel kolye",
+   "keyword": "personalized necklace",
+   "origin": "İzleme listen",
+   "change": -1.8,
+   "spark": [
+    42,
+    33,
+    36,
+    36,
+    41,
+    47,
+    43,
     43,
     39,
-    39,
-    46,
-    37
+    43,
+    37,
+    40,
+    38,
+    33
    ],
    "stale": false
   },
@@ -226,22 +111,22 @@
    "name": "Kokulu mum",
    "keyword": "scented candle",
    "origin": "İzleme listen",
-   "change": -2.6,
+   "change": -4.3,
    "spark": [
-    70,
     67,
-    64,
-    73,
-    83,
-    93,
-    97,
-    81,
-    79,
-    77,
-    72,
-    70,
+    65,
+    74,
     84,
-    70
+    91,
+    94,
+    80,
+    80,
+    76,
+    71,
+    70,
+    87,
+    83,
+    64
    ],
    "stale": false
   },
@@ -249,19 +134,19 @@
    "name": "Evcil hayvan portresi",
    "keyword": "custom pet portrait",
    "origin": "İzleme listen",
-   "change": -14.3,
+   "change": -15.0,
    "spark": [
-    7,
-    6,
-    5,
-    5,
     5,
     6,
+    5,
+    5,
+    5,
     8,
-    7,
-    7,
     6,
+    7,
+    7,
     5,
+    4,
     4,
     4,
     3
@@ -269,7 +154,7 @@
    "stale": false
   }
  ],
- "products_updated_at": "2026-12-13T19:20+00:00",
+ "products_updated_at": "2026-12-14T21:21+00:00",
  "status": {
   "TikTok": {
    "ok": true,
@@ -293,8 +178,8 @@
   },
   "Talep ölçümü": {
    "ok": true,
-   "count": 10
+   "count": 5
   }
  },
- "generated_at": "2026-12-14T09:15+00:00"
+ "generated_at": "2026-12-14T21:21+00:00"
 }

@@ -3,67 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Just Go Live / Yayıncı Odası Estetiği",
-   "heat": "Zirvede",
-   "desc": "İçerik üreticilerini tereddüt etmeden canlı yayına geçmeye teşvik eden ve yayıncı masa/oda düzenlerini merkezine alan popüler üretici akımı.",
-   "why": "TikTok'ta '#justgolive' etiketinin 1. sıraya yerleşmesiyle öne çıkıyor.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Yayıncılar için kamera arkasında kullanılacak 'On Air / Just Go Live' akrilik neon masa lambası veya yayıncı arka plan d",
-   "product_keywords": [
-    {
-     "keyword": "on air neon sign",
-     "label": "canlı yayın neon tabela"
-    },
-    {
-     "keyword": "live stream desk setup decor",
-     "label": "yayıncı masaüstü dekoru"
-    }
-   ]
-  },
-  {
-   "name": "Shop With Confidence / Güvenilir Butik Paketleme",
+   "name": "#justgolive",
    "heat": "Yükseliyor",
-   "desc": "Küçük işletmelerin ve butik satıcıların sipariş hazırlama süreçlerinde müşteri güvenini ve profesyonelliği vurgulayan paketleme akımı.",
-   "why": "TikTok'ta '#shopwithconfidence' etiketinin 2. sırada yükselmesiyle dikkat çekiyor.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Küçük işletmelere yönelik estetik paketleme mühürleri, güven ve orijinallik temalı teşekkür kartları ve kutu çıkartma se",
-   "product_keywords": [
-    {
-     "keyword": "small business packaging stickers",
-     "label": "küçük işletme paketleme çıkartması"
-    },
-    {
-     "keyword": "thank you cards for small business",
-     "label": "butik teşekkür kartı"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Volleyball Bracket / Turnuva Takip Panoları",
-   "heat": "Yeni çıktı",
-   "desc": "NCAA ve okul voleybol turnuva sezonuyla beraber taraftarların ve sporcuların maç eşleşmelerini takip edip doldurduğu bracket kültürü.",
-   "why": "Google'da 'volleyball bracket' teriminin hızla yükselen aramalara girmesi.",
+   "name": "#shopwithconfidence",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Voleybol takımları ve taraftarları için silinebilir (dry-erase) veya indirip yazdırılabilir estetik voleybol turnuva eşl",
-   "product_keywords": [
-    {
-     "keyword": "volleyball tournament bracket poster",
-     "label": "voleybol turnuva eşleşme posteri"
-    },
-    {
-     "keyword": "dry erase tournament bracket",
-     "label": "silinebilir turnuva takip panosu"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#punchthemonkey",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-13T20:33+00:00",
+ "trends_updated_at": "2026-12-14T09:15+00:00",
  "products": [
   {
    "name": "punch maymun yaka iğnesi",
@@ -308,20 +281,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-13T20:33+00:00"
+ "generated_at": "2026-12-14T09:15+00:00"
 }

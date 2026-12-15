@@ -3,40 +3,107 @@
  "sample": false,
  "trends": [
   {
-   "name": "#justgolive",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "PS5 Pro Konsol Kişiselleştirme ve Donanım",
+   "heat": "Zirvede",
+   "desc": "PS5 Pro'nun yeni stok dalgası ve hızla tükenmesiyle oyuncuların konsol aksesuarları ve kişiselleştirme ürünlerine ilgisi tavan yaptı.",
+   "why": "Google yükselen aramalarda 'ps5 pro' stok tükenme ve yeni tedarik haberleriyle 200+ arama hacmine ulaştı.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "3D baskı minimalist PS5 Pro dikey/yatay stantları ve özel mat vinil konsol kaplamaları.",
+   "product_keywords": [
+    {
+     "keyword": "ps5 pro skin wrap",
+     "label": "PS5 Pro vinil kaplama"
+    },
+    {
+     "keyword": "ps5 pro horizontal stand 3d print",
+     "label": "3D baskı PS5 Pro stant"
+    }
+   ]
   },
   {
-   "name": "#shopwithconfidence",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Punch The Monkey / 2000'ler Y2K İnternet Nostaljisi",
+   "heat": "Yeni çıktı",
+   "desc": "2000'lerin başındaki efsanevi flash banner oyununu hatırlatan Y2K nostaljisi ve erken dönem web estetiği akımı.",
+   "why": "TikTok popüler etiketlerinde '#punchthemonkey' 3. sıraya yükseldi.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "2000'ler pop-up reklam grafikleriyle tasarlanmış retro tişörtler, nostaljik flash oyun temalı laptop çıkartmaları.",
+   "product_keywords": [
+    {
+     "keyword": "y2k internet aesthetic t-shirt",
+     "label": "Y2K internet estetiği tişört"
+    },
+    {
+     "keyword": "retro flash game stickers",
+     "label": "retro flash oyun çıkartmaları"
+    }
+   ]
   },
   {
-   "name": "#punchthemonkey",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "name": "Regencycore & Bridgerton Romantizmi",
+   "heat": "Hızla yükseliyor",
+   "desc": "Nicola Coughlan'ın yeniden gündeme gelmesiyle canlanan Bridgerton esintili klasik romantik dönem estetiği.",
+   "why": "Google'da 'nicola coughlan' araması 100+ hacimle öne çıktı ve Bridgerton vurgusuyla trend oldu.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Regency dönemi çiçek desenli el yapımı bez çantalar, pirinç detaylı mühür mumu setleri ve romantik kitap ayraçları.",
+   "product_keywords": [
+    {
+     "keyword": "regencycore tote bag",
+     "label": "regencycore bez çanta"
+    },
+    {
+     "keyword": "vintage wax seal stamp kit",
+     "label": "vintage mühür mumu damgası seti"
+    }
+   ]
+  },
+  {
+   "name": "İlk Kar & Kış Konforu (First Snowfall Coziness)",
+   "heat": "Hızla yükseliyor",
+   "desc": "Kışın ilk yoğun kar yağışıyla birlikte tüketicilerin sıcak, hygge ve kış temalı ev yaşam ürünlerine yönelmesi.",
+   "why": "Google'da 'chicago weather snowfall' araması ilk kar birikintisi uyarısıyla 1000+ hacme ulaştı.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Sedir ağacı ve vanilya notalı 'First Snow' el yapımı soya mumu ile sıcak tutan kalın el örgüsü bereler.",
+   "product_keywords": [
+    {
+     "keyword": "first snow scented candle",
+     "label": "ilk kar kokulu soya mumu"
+    },
+    {
+     "keyword": "chunky knit winter beanie",
+     "label": "kalın örgü kış beresi"
+    }
+   ]
+  },
+  {
+   "name": "İnternet Kesintisi & Offline Yaşam Mizahı",
+   "heat": "Yeni çıktı",
+   "desc": "Büyük altyapı kesintileri sonrası viral olan '42 saat içinde internet çökecek' meme akımı ve dijital detoks ironisi.",
+   "why": "Google'da 'spectrum outage' araması 'In 42 hours, the internet will shut down' viral gönderisiyle 500+ hacme ulaştı.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "'Offline Mode' yazılı ironik retro t-shirtler ve internetsiz vakit geçirme amaçlı analog günlük kitleri.",
+   "product_keywords": [
+    {
+     "keyword": "offline mode aesthetic shirt",
+     "label": "çevrimdışı mod baskılı tişört"
+    },
+    {
+     "keyword": "analog daily planner journal",
+     "label": "analog günlük ajanda"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-14T09:15+00:00",
+ "trends_updated_at": "2026-12-15T09:04+00:00",
  "products": [
   {
    "name": "Tığ işi çanta",
@@ -173,13 +240,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 5
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-14T21:21+00:00"
+ "generated_at": "2026-12-15T09:04+00:00"
 }

@@ -3,40 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "#shopwithconfidence",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Punch the Monkey Y2K Nostaljisi",
+   "heat": "Hızla yükseliyor",
+   "desc": "2000'lerin başındaki ikonik banner reklamı ve web oyunu 'Punch the Monkey' üzerinden gelişen nostaljik internet mizahı akımı.",
+   "why": "TikTok Creative Center verilerinde #punchthemonkey 2. sırada, bağlantılı #punch etiketi ise 3. sırada yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Y2K erken internet estetiğine sahip pikselli 'Punch the Monkey' grafik tişörtleri ve nostaljik laptop sticker setleri.",
+   "product_keywords": [
+    {
+     "keyword": "punch the monkey shirt",
+     "label": "Punch the Monkey tişört"
+    },
+    {
+     "keyword": "y2k internet meme sticker",
+     "label": "Y2K internet meme çıkartması"
+    }
+   ]
   },
   {
-   "name": "#punchthemonkey",
+   "name": "The Hunger Games Fandom Rönesansı",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "desc": "Yeni öncül film 'Sunrise on the Reaping' gelişmeleriyle birlikte yeniden alevlenen distopik kitap ve sinema estetiği.",
+   "why": "Google yükselen aramalarda 'the hunger games' ve yeni film haberleriyle birlikte arama hacmi artış gösterdi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Panem Mıntıka (District) temalı minimalist kanvas bez çantalar ve kitap alıntıları içeren işlemeli sweatshirt'ler.",
+   "product_keywords": [
+    {
+     "keyword": "hunger games district tote bag",
+     "label": "Açlık Oyunları bez çanta"
+    },
+    {
+     "keyword": "bookish quote embroidered sweatshirt",
+     "label": "Kitap alıntılı işlemeli sweatshirt"
+    }
+   ]
   },
   {
-   "name": "#punch",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "name": "Doctor Doom & Retro Marvel Estetiği",
+   "heat": "Yeni çıktı",
+   "desc": "Avengers: Doomsday ve sonrası yol haritasına dair spekülasyonlarla birlikte Doctor Doom ve klasik çizgi roman estetiğine artan hayran ilgisi.",
+   "why": "Google yükselen aramalarda 'marvel slate after avengers doomsday' araması yükselişe geçti.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Retro çizgi roman panel tasarımlı Doctor Doom posterleri ve vintage esintili grafik tişörtler.",
+   "product_keywords": [
+    {
+     "keyword": "retro comic book poster",
+     "label": "Retro çizgi roman posteri"
+    },
+    {
+     "keyword": "doctor doom vintage tee",
+     "label": "Doctor Doom vintage tişört"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-16T16:27+00:00",
+ "trends_updated_at": "2026-12-16T23:38+00:00",
  "products": [
   {
    "name": "Tığ işi çanta",
@@ -173,13 +200,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-16T16:27+00:00"
+ "generated_at": "2026-12-16T23:38+00:00"
 }

@@ -3,67 +3,47 @@
  "sample": false,
  "trends": [
   {
-   "name": "Punch the Monkey Y2K Nostaljisi",
+   "name": "Punch The Monkey (Y2K İnternet Nostaljisi)",
    "heat": "Hızla yükseliyor",
-   "desc": "2000'lerin başındaki ikonik banner reklamı ve web oyunu 'Punch the Monkey' üzerinden gelişen nostaljik internet mizahı akımı.",
-   "why": "TikTok Creative Center verilerinde #punchthemonkey 2. sırada, bağlantılı #punch etiketi ise 3. sırada yer alıyor.",
+   "desc": "2000'lerin başındaki ikonik 'Punch the Monkey' web banner reklamı ve retro flash oyun estetiğinin TikTok üzerinde viral bir meme ve meydan okumaya dönüşmesi.",
+   "why": "TikTok trendlerinde #punchthemonkey 2. sırada, bağlantılı #punch etiketi ise 3. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Y2K erken internet estetiğine sahip pikselli 'Punch the Monkey' grafik tişörtleri ve nostaljik laptop sticker setleri.",
+   "idea": "Nostaljik 2000'ler flash banner görselleri içeren retro grafik tişörtler ve laptop çıkartma setleri.",
    "product_keywords": [
     {
      "keyword": "punch the monkey shirt",
-     "label": "Punch the Monkey tişört"
+     "label": "retro maymun baskılı tişört"
     },
     {
      "keyword": "y2k internet meme sticker",
-     "label": "Y2K internet meme çıkartması"
+     "label": "y2k internet meme çıkartması"
     }
    ]
   },
   {
-   "name": "The Hunger Games Fandom Rönesansı",
-   "heat": "Yükseliyor",
-   "desc": "Yeni öncül film 'Sunrise on the Reaping' gelişmeleriyle birlikte yeniden alevlenen distopik kitap ve sinema estetiği.",
-   "why": "Google yükselen aramalarda 'the hunger games' ve yeni film haberleriyle birlikte arama hacmi artış gösterdi.",
+   "name": "Shop With Confidence (Şeffaf Butik Paketleme)",
+   "heat": "Zirvede",
+   "desc": "Bağımsız üreticilerin ve TikTok satıcılarının alıcılara güven aşılamak amacıyla sipariş hazırlama ve orijinallik güvencesini öne çıkardığı akım.",
+   "why": "TikTok Creative Center verilerinde #shopwithconfidence etiketi 1. sırada yer aldı.",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Panem Mıntıka (District) temalı minimalist kanvas bez çantalar ve kitap alıntıları içeren işlemeli sweatshirt'ler.",
+   "idea": "Küçük işletmeler için özel tasarım 'Shop with Confidence' paket mühür çıkartmaları ve teşekkür kartı şablonları.",
    "product_keywords": [
     {
-     "keyword": "hunger games district tote bag",
-     "label": "Açlık Oyunları bez çanta"
+     "keyword": "small business packaging stickers",
+     "label": "butik paketleme çıkartmaları"
     },
     {
-     "keyword": "bookish quote embroidered sweatshirt",
-     "label": "Kitap alıntılı işlemeli sweatshirt"
-    }
-   ]
-  },
-  {
-   "name": "Doctor Doom & Retro Marvel Estetiği",
-   "heat": "Yeni çıktı",
-   "desc": "Avengers: Doomsday ve sonrası yol haritasına dair spekülasyonlarla birlikte Doctor Doom ve klasik çizgi roman estetiğine artan hayran ilgisi.",
-   "why": "Google yükselen aramalarda 'marvel slate after avengers doomsday' araması yükselişe geçti.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Retro çizgi roman panel tasarımlı Doctor Doom posterleri ve vintage esintili grafik tişörtler.",
-   "product_keywords": [
-    {
-     "keyword": "retro comic book poster",
-     "label": "Retro çizgi roman posteri"
-    },
-    {
-     "keyword": "doctor doom vintage tee",
-     "label": "Doctor Doom vintage tişört"
+     "keyword": "order packaging seals",
+     "label": "sipariş paket mühürleri"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-16T23:38+00:00",
+ "trends_updated_at": "2026-12-17T03:47+00:00",
  "products": [
   {
    "name": "Tığ işi çanta",
@@ -201,12 +181,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-16T23:38+00:00"
+ "generated_at": "2026-12-17T03:47+00:00"
 }

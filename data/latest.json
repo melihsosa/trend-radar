@@ -3,47 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "Punch The Monkey (Y2K İnternet Nostaljisi)",
-   "heat": "Hızla yükseliyor",
-   "desc": "2000'lerin başındaki ikonik 'Punch the Monkey' web banner reklamı ve retro flash oyun estetiğinin TikTok üzerinde viral bir meme ve meydan okumaya dönüşmesi.",
-   "why": "TikTok trendlerinde #punchthemonkey 2. sırada, bağlantılı #punch etiketi ise 3. sırada yer aldı.",
+   "name": "Kevin McCallister Kırmızı Bere Nostaljisi",
+   "heat": "Yükseliyor",
+   "desc": "Home Alone filminin ana karakteri Kevin McCallister'ın ikonik kırmızı kış beresinin açık artırmaya çıkmasıyla yeniden canlanan 90'lar kış nostaljisi.",
+   "why": "Google aramalarda 'kevin mccallister' sorgusunun Home Alone beresi haberiyle hızla yükselmesiyle görüldü.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "Nostaljik 2000'ler flash banner görselleri içeren retro grafik tişörtler ve laptop çıkartma setleri.",
+   "idea": "Kevin McCallister tarzı retro örgülü kırmızı kış beresi ve uyumlu atkı seti.",
    "product_keywords": [
     {
-     "keyword": "punch the monkey shirt",
-     "label": "retro maymun baskılı tişört"
+     "keyword": "kevin mccallister beanie",
+     "label": "Kevin McCallister beresi"
     },
     {
-     "keyword": "y2k internet meme sticker",
-     "label": "y2k internet meme çıkartması"
+     "keyword": "home alone red hat",
+     "label": "Home Alone kırmızı şapka"
     }
    ]
   },
   {
-   "name": "Shop With Confidence (Şeffaf Butik Paketleme)",
-   "heat": "Zirvede",
-   "desc": "Bağımsız üreticilerin ve TikTok satıcılarının alıcılara güven aşılamak amacıyla sipariş hazırlama ve orijinallik güvencesini öne çıkardığı akım.",
-   "why": "TikTok Creative Center verilerinde #shopwithconfidence etiketi 1. sırada yer aldı.",
+   "name": "Punch The Monkey Retro İnternet Dalgası",
+   "heat": "Hızla yükseliyor",
+   "desc": "Erken dönem internet ve 2000'ler pop kültürünün ikonik banner oyunu 'Punch the Monkey' temasının TikTok'ta yeniden viral hale gelmesi.",
+   "why": "TikTok Creative Center verilerinde #punchthemonkey ve #punch etiketlerinin üst sıralarda yer almasıyla görüldü.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Küçük işletmeler için özel tasarım 'Shop with Confidence' paket mühür çıkartmaları ve teşekkür kartı şablonları.",
+   "idea": "Nostaljik piksel grafikli 'Punch the Monkey' illüstrasyonlu tişört ve laptop sticker paketi.",
    "product_keywords": [
     {
-     "keyword": "small business packaging stickers",
-     "label": "butik paketleme çıkartmaları"
+     "keyword": "punch the monkey t-shirt",
+     "label": "Punch the Monkey tişört"
     },
     {
-     "keyword": "order packaging seals",
-     "label": "sipariş paket mühürleri"
+     "keyword": "retro flash game sticker",
+     "label": "retro flash oyunu çıkartması"
+    }
+   ]
+  },
+  {
+   "name": "2027 AI Distopyası ve 'Get Some Sleep' Mizahı",
+   "heat": "Yeni çıktı",
+   "desc": "Anthropic kurucu ortağının '2027 çok daha zor olacak, Noel'de biraz uyuyun' sözleriyle teknoloji çevrelerinde başlayan distopik yapay zeka mizahı.",
+   "why": "Google yükselen aramalarda 'anthropic cofounder 2027 predictions' sorgusu ve ilgili haberlerin öne çıkmasıyla görüldü.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "'Get Some Sleep Before 2027 / AI Takeover' yazılı minimalist yazılımcı kahve kupası.",
+   "product_keywords": [
+    {
+     "keyword": "ai predictions 2027 mug",
+     "label": "2027 yapay zeka kupası"
+    },
+    {
+     "keyword": "developer humorous quote hoodie",
+     "label": "yazılımcı mizah kapüşonlusu"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-17T03:47+00:00",
+ "trends_updated_at": "2026-12-17T12:01+00:00",
  "products": [
   {
    "name": "retro maymun baskılı tişört",
@@ -265,7 +285,7 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
@@ -273,12 +293,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 9
   }
  },
- "generated_at": "2026-12-17T11:09+00:00"
+ "generated_at": "2026-12-17T12:01+00:00"
 }

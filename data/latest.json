@@ -3,40 +3,107 @@
  "sample": false,
  "trends": [
   {
-   "name": "#silverpalace",
+   "name": "Blue Velvet Estetiği",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "desc": "Kış davetleri ve kraliyet stiliyle öne çıkan, zengin ve nostaljik mavi kadife kumaş ve aksesuar akımı.",
+   "why": "Google Trends'te 'blue velvet' araması kraliyet haberleriyle birlikte 2000+ arama hacmine ulaştı.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "El yapımı koyu mavi kadife saç fiyonkları (hair bows) ve kişiselleştirilmiş kadife takı çantaları.",
+   "product_keywords": [
+    {
+     "keyword": "blue velvet hair bow",
+     "label": "mavi kadife saç fiyonku"
+    },
+    {
+     "keyword": "custom velvet jewelry pouch",
+     "label": "özel kadife takı kesesi"
+    }
+   ]
   },
   {
-   "name": "#punchthemonkey",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Silver Palace Y2K Gümüş Takı Akımı",
+   "heat": "Zirvede",
+   "desc": "Gençlerin benimsediği parlak metalik dokular, fütüristik krom detaylar ve katmanlı gümüş takı estetiği.",
+   "why": "TikTok Creative Center verilerinde '#silverpalace' etiketi 1. sıraya yerleşti.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Katmanlı Y2K tarzı kalın gümüş kaplama zincir kolyeler ve gotik/fütüristik motifli gümüş yüzükler.",
+   "product_keywords": [
+    {
+     "keyword": "chunky silver chain necklace",
+     "label": "kalın gümüş zincir kolye"
+    },
+    {
+     "keyword": "y2k grunge silver ring",
+     "label": "y2k grunge gümüş yüzük"
+    }
+   ]
   },
   {
-   "name": "#punch",
+   "name": "The Last of Us Post-Apokaliptik Estetik",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "desc": "Kıyamet sonrası hayatta kalma teması, doğa-mantar desenleri ve yıpratılmış (distressed) giyim tarzı.",
+   "why": "Google Trends'te 'the last of us' araması 500+ hacimle yükselişe geçti.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Eskitme efektli kanvas askılı postacı çantaları ve Firefly amblemli pirinç madalyon kolyeler.",
+   "product_keywords": [
+    {
+     "keyword": "distressed canvas messenger bag",
+     "label": "eskitme kanvas postacı çantası"
+    },
+    {
+     "keyword": "firefly pendant necklace",
+     "label": "firefly kolye ucu"
+    }
+   ]
+  },
+  {
+   "name": "Punch The Monkey Retro Web Mizahı",
+   "heat": "Hızla yükseliyor",
+   "desc": "Erken dönem internet ve 2000'ler flash oyun banner kültürünü tiye alan retro nostaljik meme akımı.",
+   "why": "TikTok'ta '#punchthemonkey' ve '#punch' etiketleri 2. ve 3. sıralarda trend oldu.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "2000'ler pop-up banner grafiklerine sahip nostaljik piksel sticker setleri ve ironik tişörtler.",
+   "product_keywords": [
+    {
+     "keyword": "y2k retro web sticker pack",
+     "label": "y2k retro web çıkartma paketi"
+    },
+    {
+     "keyword": "ironic pixel graphic t-shirt",
+     "label": "ironik piksel grafik tişört"
+    }
+   ]
+  },
+  {
+   "name": "Afrofütüristik Pençe & Geometrik Takı",
+   "heat": "Yükseliyor",
+   "desc": "Black Panther ve Wakanda evreninden ilham alan geometrik hatlar, keskin pençe detayları ve fütüristik kabile motifleri.",
+   "why": "Google Trends'te 'black panther' araması Marvel haberleriyle birlikte 2000+ hacme ulaştı.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Siyah mat veya gümüş metalden yapılmış minimalist pençe formunda choker kolyeler.",
+   "product_keywords": [
+    {
+     "keyword": "minimalist claw choker",
+     "label": "minimalist pençe choker kolye"
+    },
+    {
+     "keyword": "wakanda style pendant",
+     "label": "wakanda tarzı kolye ucu"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-17T23:59+00:00",
+ "trends_updated_at": "2026-12-18T04:06+00:00",
  "products": [
   {
    "name": "retro maymun baskılı tişört",
@@ -258,20 +325,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 5
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 9
   }
  },
- "generated_at": "2026-12-17T23:59+00:00"
+ "generated_at": "2026-12-18T04:06+00:00"
 }

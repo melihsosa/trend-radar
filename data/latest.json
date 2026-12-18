@@ -3,67 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Punch the Monkey (Y2K Web Nostaljisi)",
-   "heat": "Hızla yükseliyor",
-   "desc": "2000'ler başının unutulmaz Flash reklamı 'Punch the Monkey', Z kuşağının Y2K retro internet estetiği ve meme akımı olarak yeniden viral hale geldi.",
-   "why": "TikTok trend listesinde #punchthemonkey 2. sırada ve #punch 3. sırada yer alıyor.",
+   "name": "#silverpalace",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Erken internet dönemi banner tasarımlarını taşıyan retro grafik tişörtler, nostaljik mousepadler ve laptop çıkartmaları.",
-   "product_keywords": [
-    {
-     "keyword": "punch the monkey shirt",
-     "label": "Punch the Monkey Tişört"
-    },
-    {
-     "keyword": "y2k retro web sticker",
-     "label": "Y2K Retro Web Çıkartması"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Silver Palace Estetiği",
-   "heat": "Zirvede",
-   "desc": "Parlak gümüş takılar, saray/barok esintileri ve fütüristik gotik metal aksesuarların öne çıktığı dikkat çekici bir takı ve görsel estetik akımıdır.",
-   "why": "TikTok Creative Center verilerinde #silverpalace etiketi 1. sırada yer alıyor.",
+   "name": "#punchthemonkey",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
     "TikTok"
    ],
-   "idea": "Barok ve gotik detaylı el yapımı gümüş saray kolyeleri, tılsımlı yüzükler ve metalik gümüş saç aksesuarları.",
-   "product_keywords": [
-    {
-     "keyword": "vintage silver gothic ring",
-     "label": "Vintage Gotik Gümüş Yüzük"
-    },
-    {
-     "keyword": "silver palace charm necklace",
-     "label": "Gümüş Saray Tılsım Kolye"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Açık Dijital Kütüphane & Arşivcilik Hareketi",
-   "heat": "Yeni çıktı",
-   "desc": "Büyük gölge kütüphane Anna's Archive'ın kapatılma riskiyle karşılaşması, kitapseverler ve öğrenciler arasında açık bilgiye erişim ve dijital arşivleme kültürünü yeniden canlandırdı.",
-   "why": "Google Arama trendlerinde 'anna archive' sorgusu ani bir yükseliş gösterdi.",
+   "name": "#punch",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Açık erişim, dijital arşivcilik ve bibliyofil temalı sloganlara sahip kanvas bez çantalar ve kitap ayracı setleri.",
-   "product_keywords": [
-    {
-     "keyword": "book lover tote bag",
-     "label": "Kitapsever Kanvas Bez Çanta"
-    },
-    {
-     "keyword": "library archivist sticker",
-     "label": "Kütüphane ve Arşiv Çıkartması"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-17T19:27+00:00",
+ "trends_updated_at": "2026-12-17T23:59+00:00",
  "products": [
   {
    "name": "retro maymun baskılı tişört",
@@ -292,13 +265,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 9
   }
  },
- "generated_at": "2026-12-17T19:27+00:00"
+ "generated_at": "2026-12-17T23:59+00:00"
 }

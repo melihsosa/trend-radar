@@ -3,67 +3,107 @@
  "sample": false,
  "trends": [
   {
-   "name": "Silver Palace Estetiği",
-   "heat": "Hızla yükseliyor",
-   "desc": "Parlak metalik gümüş tonları, barok saray süslemeleri ve gösterişli vintage mücevherleri öne çıkaran retro-fütüristik ve saray esintili bir görsel tarz.",
-   "why": "TikTok trend listesinde #silverpalace etiketi 1. sırada yer aldı.",
+   "name": "Silver Palace Metalik Estetik",
+   "heat": "Zirvede",
+   "desc": "Işıltılı, fütüristik gümüş ve metalik tonların öne çıktığı şık mücevher ve parlak aksesuar akımı.",
+   "why": "TikTok Creative Center verilerinde #silverpalace etiketi 1. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Vintage barok tarzı gümüş el aynaları, gümüş kaplama antika görünümlü takı kutuları ve gösterişli metalik yüzükler.",
+   "idea": "Gümüş kaplama kalın yüzük setleri ve saray estetiğini yansıtan el yapımı metalik takılar.",
    "product_keywords": [
     {
-     "keyword": "silver baroque mirror",
-     "label": "gümüş barok ayna"
+     "keyword": "chunky silver ring set",
+     "label": "kalın gümüş yüzük seti"
     },
     {
-     "keyword": "vintage silver jewelry box",
-     "label": "vintage gümüş takı kutusu"
+     "keyword": "silver statement necklace",
+     "label": "gümüş gösterişli kolye"
     }
    ]
   },
   {
-   "name": "Punch the Monkey Nostaljisi",
-   "heat": "Yeni çıktı",
-   "desc": "2000'lerin başındaki erken internet flash oyunlarını, pop-up banner mizahını ve Y2K dijital nostaljisini yeniden canlandıran ironik bir akım.",
-   "why": "TikTok'ta #punchthemonkey 2. sırada ve bağlantılı #punch etiketi 3. sırada yer aldı.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Erken internet estetiğinde tasarlanmış piksel/retro grafik tişörtler, laptop sticker setleri ve nostaljik anahtarlıklar.",
-   "product_keywords": [
-    {
-     "keyword": "y2k web aesthetic shirt",
-     "label": "y2k internet temalı tişört"
-    },
-    {
-     "keyword": "retro flash game sticker",
-     "label": "retro flash oyun çıkartması"
-    }
-   ]
-  },
-  {
-   "name": "Cook Islands Tropikal Seyahat Teması",
+   "name": "Coordinated Christmas Look",
    "heat": "Yükseliyor",
-   "desc": "Güney Pasifik'in el değmemiş plajlarını, Polinezya motiflerini ve sakin ada yaşamını öne çıkaran minimalist ada kaçışı ve dekorasyon akımı.",
-   "why": "Google yükselen aramalarda 'cook islands' 2000+ arama hacmiyle öne çıktı.",
+   "desc": "Yılbaşı döneminde aile üyelerinin ve anne-kızların birbiriyle renk ve doku uyumu yakaladığı şık bayram giyim stili.",
+   "why": "Google'da 'meghan lilibet coordinated christmas look' araması 500+ hacim ile yükselişe geçti.",
    "sources": [
     "Google"
    ],
-   "idea": "Cook Adaları temalı retro minimalist seyahat afişleri, ada koordinat baskılı kupalar ve Polinezya sedef/kabuk takıları.",
+   "idea": "Anne-kız eşleşen kadife fiyonk setleri veya koordineli yılbaşı desenli el yapımı kazaklar.",
    "product_keywords": [
     {
-     "keyword": "cook islands travel poster",
-     "label": "cook adaları seyahat posteri"
+     "keyword": "mother daughter matching christmas outfit",
+     "label": "anne kız uyumlu yılbaşı kombini"
     },
     {
-     "keyword": "polynesian pearl shell necklace",
-     "label": "polinezya sedef kolye"
+     "keyword": "coordinated holiday sweater",
+     "label": "eşleşen tatil kazağı"
+    }
+   ]
+  },
+  {
+   "name": "Faux Bob Saç Şekillendirme Trendi",
+   "heat": "Hızla yükseliyor",
+   "desc": "Saçları kestirmeden kısa bob görünümü kazandıran, tatil ve parti sezonu için pratik retro saç şekillendirme akımı.",
+   "why": "Google yükselen aramalarda 'brittany mahomes faux bob' araması 1000+ hacme ulaştı.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Saçı içe kıvırıp bob görünümü veren gizli şekillendirici bantlar ve vintage saç pens setleri.",
+   "product_keywords": [
+    {
+     "keyword": "faux bob hair tool",
+     "label": "sahte bob saç şekillendirme aparatı"
+    },
+    {
+     "keyword": "vintage hair styling pins",
+     "label": "vintage saç pensi"
+    }
+   ]
+  },
+  {
+   "name": "Punch The Monkey Y2K İnternet Nostaljisi",
+   "heat": "Zirvede",
+   "desc": "2000'lerin başındaki nostaljik internet pop-up banner oyununu anımsatan mizahi retro görsel akımı.",
+   "why": "TikTok'ta #punchthemonkey ve #punch hashtag'leri eş zamanlı olarak 2. ve 3. sıralarda trend oldu.",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "Erken 2000'ler internet meme kültürünü yansıtan nostaljik grafik tişörtler ve laptop sticker paketleri.",
+   "product_keywords": [
+    {
+     "keyword": "y2k internet aesthetic t-shirt",
+     "label": "y2k internet estetiği tişört"
+    },
+    {
+     "keyword": "retro flash game stickers",
+     "label": "retro flash oyun çıkartmaları"
+    }
+   ]
+  },
+  {
+   "name": "Palworld x Fortnite Gamer Estetiği",
+   "heat": "Yükseliyor",
+   "desc": "Hayatta kalma ve canavar toplama oyunlarının popüler kültüre taşınmasıyla yükselen masaüstü gamer estetiği.",
+   "why": "Google yükselen trendlerinde 'palworld fortnite' araması 500+ aramayla hızla gündem oldu.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Oyun canavarı temalı özel tasarım 3D baskı masa aksesuarları ve geniş oyuncu mousepad'leri.",
+   "product_keywords": [
+    {
+     "keyword": "gaming desk mat",
+     "label": "oyuncu masa pedi"
+    },
+    {
+     "keyword": "creature tamer sticker pack",
+     "label": "oyun temalı çıkartma paketi"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-18T17:02+00:00",
+ "trends_updated_at": "2026-12-18T21:24+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -193,7 +233,7 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
@@ -201,7 +241,7 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 3
+   "count": 5
   },
   "Talep ölçümü": {
    "ok": false,
@@ -209,5 +249,5 @@
    "error": "Google Trends yanıt vermedi, önceki değerler gösteriliyor"
   }
  },
- "generated_at": "2026-12-18T17:02+00:00"
+ "generated_at": "2026-12-18T21:24+00:00"
 }

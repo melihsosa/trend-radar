@@ -3,40 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "#silverpalace",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Silver Palace Estetiği",
+   "heat": "Hızla yükseliyor",
+   "desc": "Parlak metalik gümüş tonları, barok saray süslemeleri ve gösterişli vintage mücevherleri öne çıkaran retro-fütüristik ve saray esintili bir görsel tarz.",
+   "why": "TikTok trend listesinde #silverpalace etiketi 1. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Vintage barok tarzı gümüş el aynaları, gümüş kaplama antika görünümlü takı kutuları ve gösterişli metalik yüzükler.",
+   "product_keywords": [
+    {
+     "keyword": "silver baroque mirror",
+     "label": "gümüş barok ayna"
+    },
+    {
+     "keyword": "vintage silver jewelry box",
+     "label": "vintage gümüş takı kutusu"
+    }
+   ]
   },
   {
-   "name": "#punchthemonkey",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Punch the Monkey Nostaljisi",
+   "heat": "Yeni çıktı",
+   "desc": "2000'lerin başındaki erken internet flash oyunlarını, pop-up banner mizahını ve Y2K dijital nostaljisini yeniden canlandıran ironik bir akım.",
+   "why": "TikTok'ta #punchthemonkey 2. sırada ve bağlantılı #punch etiketi 3. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Erken internet estetiğinde tasarlanmış piksel/retro grafik tişörtler, laptop sticker setleri ve nostaljik anahtarlıklar.",
+   "product_keywords": [
+    {
+     "keyword": "y2k web aesthetic shirt",
+     "label": "y2k internet temalı tişört"
+    },
+    {
+     "keyword": "retro flash game sticker",
+     "label": "retro flash oyun çıkartması"
+    }
+   ]
   },
   {
-   "name": "#punch",
+   "name": "Cook Islands Tropikal Seyahat Teması",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "desc": "Güney Pasifik'in el değmemiş plajlarını, Polinezya motiflerini ve sakin ada yaşamını öne çıkaran minimalist ada kaçışı ve dekorasyon akımı.",
+   "why": "Google yükselen aramalarda 'cook islands' 2000+ arama hacmiyle öne çıktı.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Cook Adaları temalı retro minimalist seyahat afişleri, ada koordinat baskılı kupalar ve Polinezya sedef/kabuk takıları.",
+   "product_keywords": [
+    {
+     "keyword": "cook islands travel poster",
+     "label": "cook adaları seyahat posteri"
+    },
+    {
+     "keyword": "polynesian pearl shell necklace",
+     "label": "polinezya sedef kolye"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-18T11:43+00:00",
+ "trends_updated_at": "2026-12-18T17:02+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -166,15 +193,15 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": false,
@@ -182,5 +209,5 @@
    "error": "Google Trends yanıt vermedi, önceki değerler gösteriliyor"
   }
  },
- "generated_at": "2026-12-18T11:43+00:00"
+ "generated_at": "2026-12-18T17:02+00:00"
 }

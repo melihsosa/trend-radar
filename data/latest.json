@@ -106,98 +106,6 @@
  "trends_updated_at": "2026-12-18T04:06+00:00",
  "products": [
   {
-   "name": "retro maymun baskılı tişört",
-   "keyword": "punch the monkey shirt",
-   "origin": "Akım: Punch The Monkey (Y2K İnternet Nostaljisi)",
-   "change": 100.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    100,
-    76,
-    36,
-    30,
-    18,
-    0,
-    0
-   ],
-   "stale": false
-  },
-  {
-   "name": "y2k internet meme çıkartması",
-   "keyword": "y2k internet meme sticker",
-   "origin": "Akım: Punch The Monkey (Y2K İnternet Nostaljisi)",
-   "change": 0.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "stale": false
-  },
-  {
-   "name": "butik paketleme çıkartmaları",
-   "keyword": "small business packaging stickers",
-   "origin": "Akım: Shop With Confidence (Şeffaf Butik Paketleme)",
-   "change": 0.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "stale": false
-  },
-  {
-   "name": "sipariş paket mühürleri",
-   "keyword": "order packaging seals",
-   "origin": "Akım: Shop With Confidence (Şeffaf Butik Paketleme)",
-   "change": 0.0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "stale": false
-  },
-  {
    "name": "Telefon süsü",
    "keyword": "phone charm",
    "origin": "İzleme listen",
@@ -218,7 +126,7 @@
     34,
     42
    ],
-   "stale": false
+   "stale": true
   },
   {
    "name": "Tığ işi çanta",
@@ -241,7 +149,7 @@
     68,
     79
    ],
-   "stale": false
+   "stale": true
   },
   {
    "name": "Kokulu mum",
@@ -264,7 +172,7 @@
     73,
     61
    ],
-   "stale": false
+   "stale": true
   },
   {
    "name": "Kişiye özel kolye",
@@ -287,7 +195,7 @@
     31,
     34
    ],
-   "stale": false
+   "stale": true
   },
   {
    "name": "Evcil hayvan portresi",
@@ -310,10 +218,10 @@
     3,
     3
    ],
-   "stale": false
+   "stale": true
   }
  ],
- "products_updated_at": "2026-12-17T11:09+00:00",
+ "products_updated_at": "2026-12-18T10:42+00:00",
  "status": {
   "TikTok": {
    "ok": true,
@@ -336,9 +244,10 @@
    "count": 5
   },
   "Talep ölçümü": {
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "count": 0,
+   "error": "Google Trends yanıt vermedi, önceki değerler gösteriliyor"
   }
  },
- "generated_at": "2026-12-18T04:06+00:00"
+ "generated_at": "2026-12-18T10:42+00:00"
 }

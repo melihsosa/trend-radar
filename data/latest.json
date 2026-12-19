@@ -3,47 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "Silver Palace Estetiği",
-   "heat": "Zirvede",
-   "desc": "TikTok'ta zirveye oturan; gösterişli gümüş tonları, barok/saray motifleri ve parlak metalik detayları bir araya getiren vintage estetik akımı.",
-   "why": "TikTok Creative Center verilerinde 'silverpalace' etiketinin 1. sırada yer almasıyla öne çıktı.",
+   "name": "Silver Palace",
+   "heat": "Yükseliyor",
+   "desc": "TikTok'ta öne çıkan, metalik gümüş dokuları, vintage saray detaylarını ve barok parıltıyı bir araya getiren estetik bir akım.",
+   "why": "TikTok Creative Center verilerinde #silverpalace etiketi 1. sırada yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Barok esintili parlak gümüş yüzükler, işlemeli gümüş el aynaları ve saray estetiğini yansıtan vintage dekoratif tepsiler",
+   "idea": "Gotik ve saray motifli vintage gümüş yüzükler, işlemeli metalik el aynaları ve kolyeler.",
    "product_keywords": [
+    {
+     "keyword": "silver palace jewelry",
+     "label": "gümüş saray takısı"
+    },
     {
      "keyword": "baroque silver ring",
      "label": "barok gümüş yüzük"
-    },
-    {
-     "keyword": "vintage silver hand mirror",
-     "label": "vintage gümüş el aynası"
     }
    ]
   },
   {
-   "name": "Punch the Monkey (Y2K Nostaljisi)",
-   "heat": "Hızla yükseliyor",
-   "desc": "2000'lerin başındaki ikonik internet flash oyunu ve pop-up reklamı Punch the Monkey'nin Z kuşağı arasında viral bir mizah ve Y2K nostalji akımına dönüşmesi.",
-   "why": "TikTok trendlerinde 'punchthemonkey' 2. sırada, 'punch' etiketi ise 3. sırada yer alarak doğrudan yükseliş gösterdi.",
+   "name": "Mr. Irrelevant",
+   "heat": "Yeni çıktı",
+   "desc": "NFL draftının son seçimine verilen ve yeni biyografi filmi duyurusuyla yeniden popülerleşen, ezilenin/beklenmeyenin başarısını kutlayan underdog kültürü.",
+   "why": "Google arama trendlerinde David Corenswet filmi haberiyle 2000+ arama alarak hızla yükseldi.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "'Mr. Irrelevant' tipografili vintage spor giyim ürünleri, şapkalar ve underdog temalı motivasyonel kupalar.",
+   "product_keywords": [
+    {
+     "keyword": "mr irrelevant shirt",
+     "label": "mr irrelevant tişörtü"
+    },
+    {
+     "keyword": "underdog graphic tee",
+     "label": "underdog grafik tişört"
+    }
+   ]
+  },
+  {
+   "name": "Punch the Monkey",
+   "heat": "Yükseliyor",
+   "desc": "2000'ler başındaki klasik internet banner oyununa ve retro internet nostaljisine atıfta bulunan viral mizahi trend.",
+   "why": "TikTok trend etiketlerinde #punchthemonkey 2. sırada, #punch ise 3. sırada yükselişte.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Retro internet ve Y2K flash oyun temasını taşıyan grafik baskılı oversize tişörtler, laptop çıkartmaları ve nostaljik an",
+   "idea": "Y2K internet mizahı ve piksel/retro maymun grafikleri içeren vinil sticker setleri ve bez çantalar.",
    "product_keywords": [
     {
-     "keyword": "punch the monkey shirt",
-     "label": "punch the monkey tişört"
+     "keyword": "punch the monkey sticker",
+     "label": "punch the monkey çıkartma"
     },
     {
-     "keyword": "y2k internet meme sticker",
-     "label": "y2k internet meme çıkartması"
+     "keyword": "y2k retro web sticker",
+     "label": "y2k retro web çıkartması"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-19T14:47+00:00",
+ "trends_updated_at": "2026-12-19T18:57+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -181,12 +201,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-19T14:47+00:00"
+ "generated_at": "2026-12-19T18:57+00:00"
 }

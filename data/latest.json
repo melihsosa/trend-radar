@@ -3,87 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Avengers: Doomsday Hype",
-   "heat": "Hızla yükseliyor",
-   "desc": "Marvel sinematik evreninin yeni filmi Doomsday ve bitiş jeneriği sonrası sahneleri etrafında gelişen yoğun hayran merakı ve popüler kültür ilgisi.",
-   "why": "Google yükselen aramalarda 'are there end credits in doomsday' sorgusu 10.000+ hacimle en çok aranan konulardan biri oldu.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Film göndermeli ve Doctor Doom temalı illüstrasyon baskılı tişörtler, retro posterler veya sticker paketleri.",
-   "product_keywords": [
-    {
-     "keyword": "doomsday fan shirt",
-     "label": "doomsday temalı tişört"
-    },
-    {
-     "keyword": "retro doom movie poster",
-     "label": "retro doom film posteri"
-    }
-   ]
-  },
-  {
-   "name": "Silver Palace Estetiği",
-   "heat": "Zirvede",
-   "desc": "TikTok'ta öne çıkan parlak metalik, gümüş takı ve gotik/fütüristik saray estetiğini yansıtan aksesuar akımı.",
-   "why": "TikTok Creative Center verilerinde #silverpalace etiketi 1. sırada yer aldı.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Gümüş kaplama kalın vintage yüzükler, saray/barok esintili gümüş zincir kolyeler ve el yapımı takı aksesuarları.",
-   "product_keywords": [
-    {
-     "keyword": "chunky silver ring",
-     "label": "kalın gümüş yüzük"
-    },
-    {
-     "keyword": "gothic silver necklace",
-     "label": "gotik gümüş kolye"
-    }
-   ]
-  },
-  {
-   "name": "Punch The Monkey Retro Meme",
+   "name": "#silverpalace",
    "heat": "Yükseliyor",
-   "desc": "Erken dönem internet kültürü ve nostaljik arcade/flash oyun mizahını yeniden canlandıran viral gençlik trendi.",
-   "why": "TikTok'ta #punchthemonkey ve #punch etiketleri sırasıyla 2. ve 3. sıralarda trend oldu.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Y2K internet mizahı ve piksel/flash art grafiklerine sahip nostaljik tişörtler, bez çantalar ve laptop çıkartmaları.",
-   "product_keywords": [
-    {
-     "keyword": "y2k retro meme shirt",
-     "label": "y2k retro meme tişört"
-    },
-    {
-     "keyword": "arcade monkey sticker",
-     "label": "arcade maymun çıkartma"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Duke's Mayo Bowl Meme Kültürü",
-   "heat": "Yeni çıktı",
-   "desc": "Amerikan kolej futbolu geleneği olan Duke's Mayo Bowl'un mayonez banyosu ve absürt kutlamaları etrafında şekillenen popüler spor-meme kültürü.",
-   "why": "Google yükselen aramalarda 'duke's mayo bowl' sorgusu 200+ trafikle gündeme girdi.",
+   "name": "#punchthemonkey",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Eğlenceli mayonez kavanozu illüstrasyonlu çoraplar, esprili grafik kupa bardaklar ve kolej temalı parodi tişörtler.",
-   "product_keywords": [
-    {
-     "keyword": "mayo lover socks",
-     "label": "mayonez temalı çorap"
-    },
-    {
-     "keyword": "funny food graphic mug",
-     "label": "esprili grafik kupa"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#punch",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-19T02:57+00:00",
+ "trends_updated_at": "2026-12-19T08:51+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -213,15 +166,15 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": false,
@@ -229,5 +182,5 @@
    "error": "Google Trends yanıt vermedi, önceki değerler gösteriliyor"
   }
  },
- "generated_at": "2026-12-19T02:57+00:00"
+ "generated_at": "2026-12-19T08:51+00:00"
 }

@@ -3,40 +3,47 @@
  "sample": false,
  "trends": [
   {
-   "name": "#silverpalace",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Silver Palace Estetiği",
+   "heat": "Zirvede",
+   "desc": "TikTok'ta zirveye oturan; gösterişli gümüş tonları, barok/saray motifleri ve parlak metalik detayları bir araya getiren vintage estetik akımı.",
+   "why": "TikTok Creative Center verilerinde 'silverpalace' etiketinin 1. sırada yer almasıyla öne çıktı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Barok esintili parlak gümüş yüzükler, işlemeli gümüş el aynaları ve saray estetiğini yansıtan vintage dekoratif tepsiler",
+   "product_keywords": [
+    {
+     "keyword": "baroque silver ring",
+     "label": "barok gümüş yüzük"
+    },
+    {
+     "keyword": "vintage silver hand mirror",
+     "label": "vintage gümüş el aynası"
+    }
+   ]
   },
   {
-   "name": "#punchthemonkey",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Punch the Monkey (Y2K Nostaljisi)",
+   "heat": "Hızla yükseliyor",
+   "desc": "2000'lerin başındaki ikonik internet flash oyunu ve pop-up reklamı Punch the Monkey'nin Z kuşağı arasında viral bir mizah ve Y2K nostalji akımına dönüşmesi.",
+   "why": "TikTok trendlerinde 'punchthemonkey' 2. sırada, 'punch' etiketi ise 3. sırada yer alarak doğrudan yükseliş gösterdi.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
-  },
-  {
-   "name": "#punch",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Retro internet ve Y2K flash oyun temasını taşıyan grafik baskılı oversize tişörtler, laptop çıkartmaları ve nostaljik an",
+   "product_keywords": [
+    {
+     "keyword": "punch the monkey shirt",
+     "label": "punch the monkey tişört"
+    },
+    {
+     "keyword": "y2k internet meme sticker",
+     "label": "y2k internet meme çıkartması"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-19T08:51+00:00",
+ "trends_updated_at": "2026-12-19T14:47+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -166,20 +173,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 2
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-19T10:13+00:00"
+ "generated_at": "2026-12-19T14:47+00:00"
 }

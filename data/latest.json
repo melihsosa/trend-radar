@@ -3,107 +3,87 @@
  "sample": false,
  "trends": [
   {
-   "name": "Silver Palace Metalik Estetik",
+   "name": "Avengers: Doomsday Hype",
+   "heat": "Hızla yükseliyor",
+   "desc": "Marvel sinematik evreninin yeni filmi Doomsday ve bitiş jeneriği sonrası sahneleri etrafında gelişen yoğun hayran merakı ve popüler kültür ilgisi.",
+   "why": "Google yükselen aramalarda 'are there end credits in doomsday' sorgusu 10.000+ hacimle en çok aranan konulardan biri oldu.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Film göndermeli ve Doctor Doom temalı illüstrasyon baskılı tişörtler, retro posterler veya sticker paketleri.",
+   "product_keywords": [
+    {
+     "keyword": "doomsday fan shirt",
+     "label": "doomsday temalı tişört"
+    },
+    {
+     "keyword": "retro doom movie poster",
+     "label": "retro doom film posteri"
+    }
+   ]
+  },
+  {
+   "name": "Silver Palace Estetiği",
    "heat": "Zirvede",
-   "desc": "Işıltılı, fütüristik gümüş ve metalik tonların öne çıktığı şık mücevher ve parlak aksesuar akımı.",
+   "desc": "TikTok'ta öne çıkan parlak metalik, gümüş takı ve gotik/fütüristik saray estetiğini yansıtan aksesuar akımı.",
    "why": "TikTok Creative Center verilerinde #silverpalace etiketi 1. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Gümüş kaplama kalın yüzük setleri ve saray estetiğini yansıtan el yapımı metalik takılar.",
+   "idea": "Gümüş kaplama kalın vintage yüzükler, saray/barok esintili gümüş zincir kolyeler ve el yapımı takı aksesuarları.",
    "product_keywords": [
     {
-     "keyword": "chunky silver ring set",
-     "label": "kalın gümüş yüzük seti"
+     "keyword": "chunky silver ring",
+     "label": "kalın gümüş yüzük"
     },
     {
-     "keyword": "silver statement necklace",
-     "label": "gümüş gösterişli kolye"
+     "keyword": "gothic silver necklace",
+     "label": "gotik gümüş kolye"
     }
    ]
   },
   {
-   "name": "Coordinated Christmas Look",
+   "name": "Punch The Monkey Retro Meme",
    "heat": "Yükseliyor",
-   "desc": "Yılbaşı döneminde aile üyelerinin ve anne-kızların birbiriyle renk ve doku uyumu yakaladığı şık bayram giyim stili.",
-   "why": "Google'da 'meghan lilibet coordinated christmas look' araması 500+ hacim ile yükselişe geçti.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Anne-kız eşleşen kadife fiyonk setleri veya koordineli yılbaşı desenli el yapımı kazaklar.",
-   "product_keywords": [
-    {
-     "keyword": "mother daughter matching christmas outfit",
-     "label": "anne kız uyumlu yılbaşı kombini"
-    },
-    {
-     "keyword": "coordinated holiday sweater",
-     "label": "eşleşen tatil kazağı"
-    }
-   ]
-  },
-  {
-   "name": "Faux Bob Saç Şekillendirme Trendi",
-   "heat": "Hızla yükseliyor",
-   "desc": "Saçları kestirmeden kısa bob görünümü kazandıran, tatil ve parti sezonu için pratik retro saç şekillendirme akımı.",
-   "why": "Google yükselen aramalarda 'brittany mahomes faux bob' araması 1000+ hacme ulaştı.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Saçı içe kıvırıp bob görünümü veren gizli şekillendirici bantlar ve vintage saç pens setleri.",
-   "product_keywords": [
-    {
-     "keyword": "faux bob hair tool",
-     "label": "sahte bob saç şekillendirme aparatı"
-    },
-    {
-     "keyword": "vintage hair styling pins",
-     "label": "vintage saç pensi"
-    }
-   ]
-  },
-  {
-   "name": "Punch The Monkey Y2K İnternet Nostaljisi",
-   "heat": "Zirvede",
-   "desc": "2000'lerin başındaki nostaljik internet pop-up banner oyununu anımsatan mizahi retro görsel akımı.",
-   "why": "TikTok'ta #punchthemonkey ve #punch hashtag'leri eş zamanlı olarak 2. ve 3. sıralarda trend oldu.",
+   "desc": "Erken dönem internet kültürü ve nostaljik arcade/flash oyun mizahını yeniden canlandıran viral gençlik trendi.",
+   "why": "TikTok'ta #punchthemonkey ve #punch etiketleri sırasıyla 2. ve 3. sıralarda trend oldu.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Erken 2000'ler internet meme kültürünü yansıtan nostaljik grafik tişörtler ve laptop sticker paketleri.",
+   "idea": "Y2K internet mizahı ve piksel/flash art grafiklerine sahip nostaljik tişörtler, bez çantalar ve laptop çıkartmaları.",
    "product_keywords": [
     {
-     "keyword": "y2k internet aesthetic t-shirt",
-     "label": "y2k internet estetiği tişört"
+     "keyword": "y2k retro meme shirt",
+     "label": "y2k retro meme tişört"
     },
     {
-     "keyword": "retro flash game stickers",
-     "label": "retro flash oyun çıkartmaları"
+     "keyword": "arcade monkey sticker",
+     "label": "arcade maymun çıkartma"
     }
    ]
   },
   {
-   "name": "Palworld x Fortnite Gamer Estetiği",
-   "heat": "Yükseliyor",
-   "desc": "Hayatta kalma ve canavar toplama oyunlarının popüler kültüre taşınmasıyla yükselen masaüstü gamer estetiği.",
-   "why": "Google yükselen trendlerinde 'palworld fortnite' araması 500+ aramayla hızla gündem oldu.",
+   "name": "Duke's Mayo Bowl Meme Kültürü",
+   "heat": "Yeni çıktı",
+   "desc": "Amerikan kolej futbolu geleneği olan Duke's Mayo Bowl'un mayonez banyosu ve absürt kutlamaları etrafında şekillenen popüler spor-meme kültürü.",
+   "why": "Google yükselen aramalarda 'duke's mayo bowl' sorgusu 200+ trafikle gündeme girdi.",
    "sources": [
     "Google"
    ],
-   "idea": "Oyun canavarı temalı özel tasarım 3D baskı masa aksesuarları ve geniş oyuncu mousepad'leri.",
+   "idea": "Eğlenceli mayonez kavanozu illüstrasyonlu çoraplar, esprili grafik kupa bardaklar ve kolej temalı parodi tişörtler.",
    "product_keywords": [
     {
-     "keyword": "gaming desk mat",
-     "label": "oyuncu masa pedi"
+     "keyword": "mayo lover socks",
+     "label": "mayonez temalı çorap"
     },
     {
-     "keyword": "creature tamer sticker pack",
-     "label": "oyun temalı çıkartma paketi"
+     "keyword": "funny food graphic mug",
+     "label": "esprili grafik kupa"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-18T21:24+00:00",
+ "trends_updated_at": "2026-12-19T02:57+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -241,7 +221,7 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 5
+   "count": 4
   },
   "Talep ölçümü": {
    "ok": false,
@@ -249,5 +229,5 @@
    "error": "Google Trends yanıt vermedi, önceki değerler gösteriliyor"
   }
  },
- "generated_at": "2026-12-18T21:24+00:00"
+ "generated_at": "2026-12-19T02:57+00:00"
 }

@@ -3,67 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "Silver Palace",
+   "name": "Star Wars: Knights of the Old Republic (KOTOR) Nostaljisi",
    "heat": "Yükseliyor",
-   "desc": "TikTok'ta öne çıkan, metalik gümüş dokuları, vintage saray detaylarını ve barok parıltıyı bir araya getiren estetik bir akım.",
-   "why": "TikTok Creative Center verilerinde #silverpalace etiketi 1. sırada yer alıyor.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Gotik ve saray motifli vintage gümüş yüzükler, işlemeli metalik el aynaları ve kolyeler.",
-   "product_keywords": [
-    {
-     "keyword": "silver palace jewelry",
-     "label": "gümüş saray takısı"
-    },
-    {
-     "keyword": "baroque silver ring",
-     "label": "barok gümüş yüzük"
-    }
-   ]
-  },
-  {
-   "name": "Mr. Irrelevant",
-   "heat": "Yeni çıktı",
-   "desc": "NFL draftının son seçimine verilen ve yeni biyografi filmi duyurusuyla yeniden popülerleşen, ezilenin/beklenmeyenin başarısını kutlayan underdog kültürü.",
-   "why": "Google arama trendlerinde David Corenswet filmi haberiyle 2000+ arama alarak hızla yükseldi.",
+   "desc": "Kült RPG oyunu KOTOR'un yeniden yapımı hakkındaki sızıntı ve gelişmelerle tetiklenen, Darth Revan ve klasik genişletilmiş evren temalı retro oyuncu ilgisi.",
+   "why": "Google'da 'star wars old republic remake' sorgusu 1000+ hacimle hızla yükselen aramalara girdi.",
    "sources": [
     "Google"
    ],
-   "idea": "'Mr. Irrelevant' tipografili vintage spor giyim ürünleri, şapkalar ve underdog temalı motivasyonel kupalar.",
+   "idea": "Darth Revan temalı minimal masaüstü standları, nostaljik KOTOR posterleri veya tematik klavye tuşları (artisan keycaps).",
    "product_keywords": [
     {
-     "keyword": "mr irrelevant shirt",
-     "label": "mr irrelevant tişörtü"
+     "keyword": "darth revan kotor t shirt",
+     "label": "darth revan kotor tişört"
     },
     {
-     "keyword": "underdog graphic tee",
-     "label": "underdog grafik tişört"
+     "keyword": "star wars old republic desk mat",
+     "label": "star wars old republic masa matı"
     }
    ]
   },
   {
-   "name": "Punch the Monkey",
-   "heat": "Yükseliyor",
-   "desc": "2000'ler başındaki klasik internet banner oyununa ve retro internet nostaljisine atıfta bulunan viral mizahi trend.",
-   "why": "TikTok trend etiketlerinde #punchthemonkey 2. sırada, #punch ise 3. sırada yükselişte.",
+   "name": "Silver Palace Estetiği",
+   "heat": "Zirvede",
+   "desc": "Gotik, barok ve saray zarafetini soğuk metalik gümüş aksesuarlarla harmanlayan popüler takı ve dekor akımı.",
+   "why": "TikTok Creative Center verilerinde #silverpalace etiketi en popüler 1. hashtag oldu.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Y2K internet mizahı ve piksel/retro maymun grafikleri içeren vinil sticker setleri ve bez çantalar.",
+   "idea": "Vintage saray motifli 925 ayar kaplama gümüş yüzükler, oymalı gümüş takı tepsileri veya kadeh formunda dekoratif mumlukl",
    "product_keywords": [
     {
-     "keyword": "punch the monkey sticker",
-     "label": "punch the monkey çıkartma"
+     "keyword": "silver vintage ring set",
+     "label": "vintage gümüş yüzük seti"
     },
     {
-     "keyword": "y2k retro web sticker",
-     "label": "y2k retro web çıkartması"
+     "keyword": "antique silver trinket dish",
+     "label": "antika gümüş takı tabağı"
+    }
+   ]
+  },
+  {
+   "name": "Retro Underrated TV Nostaljisi",
+   "heat": "Yeni çıktı",
+   "desc": "Ana akım dışında kalmış 80'ler ve 90'lar klasik televizyon dizilerine yönelik retro grafik ve nostalji arayışı.",
+   "why": "Google yükselen trendlerinde 'classic underrated cbs tv series' araması listelendi.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Nostaljik tüplü televizyon çizimli kupa bardaklar ve kült retro televizyon grafikli bez çantalar.",
+   "product_keywords": [
+    {
+     "keyword": "vintage 90s tv show mug",
+     "label": "vintage 90lar dizi kupası"
+    },
+    {
+     "keyword": "retro television wall art print",
+     "label": "retro televizyon duvar posteri"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-19T18:57+00:00",
+ "trends_updated_at": "2026-12-19T23:38+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -193,7 +193,7 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
@@ -208,5 +208,5 @@
    "count": 5
   }
  },
- "generated_at": "2026-12-19T18:57+00:00"
+ "generated_at": "2026-12-19T23:38+00:00"
 }

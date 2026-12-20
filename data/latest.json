@@ -3,67 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Avengers Doomsday & Loki Fandomu",
-   "heat": "Hızla yükseliyor",
-   "desc": "Marvel'ın yeni Avengers: Doomsday ve Secret Wars projelerine ilişkin gelişmelerle Loki ve Sentry karakterleri etrafında yeniden canlanan geek ve fandom kültürü.",
-   "why": "Google yükselen aramalarda 'loki', 'did sentry die in doomsday', 'marvel' ve 'marvel secret wars release date' sorgularının yoğun hacim yakalamasıyla tespit edildi.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Loki Variant ve Sentry amblemli vintage yıkamalı grafik tişörtler, holografik fandom stickerları ve metal pinler.",
-   "product_keywords": [
-    {
-     "keyword": "loki graphic tee",
-     "label": "loki baskılı tişört"
-    },
-    {
-     "keyword": "marvel sentry sticker",
-     "label": "sentry temalı sticker"
-    }
-   ]
-  },
-  {
-   "name": "Silver Palace & Y2K Gümüş Takı Estetiği",
-   "heat": "Zirvede",
-   "desc": "TikTok'ta popülerleşen, Y2K ve grunge esintili kalın gümüş yüzükler, zincirler ve gotik aksesuar kombinlerini öne çıkaran takı akımı.",
-   "why": "TikTok Creative Center verilerinde #silverpalace etiketinin doğrudan 1. sırada yer almasıyla belirlendi.",
+   "name": "#silverpalace",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "El yapımı dokulu gümüş yüzük setleri ve retro tarzda gümüş punk kolye tasarımları.",
-   "product_keywords": [
-    {
-     "keyword": "chunky silver rings",
-     "label": "kalın gümüş yüzük"
-    },
-    {
-     "keyword": "y2k silver pendant necklace",
-     "label": "y2k gümüş kolye"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Yayıncı Gelirleştirme & Canlı Yayın Şablonları",
-   "heat": "Yeni çıktı",
-   "desc": "Canlı yayın yapan bağımsız üreticilerin yayın içi bağış, etkileşim ve gelir modellerini optimize etmeye yönelik dijital araç arayışı.",
-   "why": "TikTok trend hashtag listesinde #livemonetization etiketinin 3. sıraya yükselmesiyle görüldü.",
+   "name": "#buckyirving",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
     "TikTok"
    ],
-   "idea": "Etsy üzerinden anında indirilebilen dijital canlı yayın arayüz setleri (stream overlays) ve bağış hedef takip şablonları",
-   "product_keywords": [
-    {
-     "keyword": "stream overlay package",
-     "label": "yayın arayüz paketi"
-    },
-    {
-     "keyword": "stream goal tracker template",
-     "label": "yayın hedef takip şablonu"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#livemonetization",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-20T08:50+00:00",
+ "trends_updated_at": "2026-12-20T14:57+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -315,13 +288,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-20T10:17+00:00"
+ "generated_at": "2026-12-20T14:57+00:00"
 }

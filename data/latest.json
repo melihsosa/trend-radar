@@ -3,67 +3,107 @@
  "sample": false,
  "trends": [
   {
-   "name": "Star Wars: Knights of the Old Republic (KOTOR) Nostaljisi",
-   "heat": "Yükseliyor",
-   "desc": "Kült RPG oyunu KOTOR'un yeniden yapımı hakkındaki sızıntı ve gelişmelerle tetiklenen, Darth Revan ve klasik genişletilmiş evren temalı retro oyuncu ilgisi.",
-   "why": "Google'da 'star wars old republic remake' sorgusu 1000+ hacimle hızla yükselen aramalara girdi.",
+   "name": "Avengers Doomsday & Gambit Fandomu",
+   "heat": "Hızla yükseliyor",
+   "desc": "Marvel'ın yeni filmi Avengers Doomsday ve Channing Tatum'un Gambit karakteri replikleri etrafında yükselen çizgi roman ve popüler kültür ilgisi.",
+   "why": "Google yükselen aramalarda 'marvel avengers doomsday post credits' 10.000+ ve Gambit haberleriyle 'channing tatum' 1.000+ aramayla yer aldı.",
    "sources": [
     "Google"
    ],
-   "idea": "Darth Revan temalı minimal masaüstü standları, nostaljik KOTOR posterleri veya tematik klavye tuşları (artisan keycaps).",
+   "idea": "Gambit tarzı parlayan oyun kartı replikaları, Savage Land temalı retro illüstrasyonlu tişörtler ve Gambit alıntı çıkartm",
    "product_keywords": [
     {
-     "keyword": "darth revan kotor t shirt",
-     "label": "darth revan kotor tişört"
+     "keyword": "gambit playing cards",
+     "label": "gambit oyun kartları"
     },
     {
-     "keyword": "star wars old republic desk mat",
-     "label": "star wars old republic masa matı"
+     "keyword": "savage land comic t shirt",
+     "label": "savage land çizgi roman tişörtü"
     }
    ]
   },
   {
-   "name": "Silver Palace Estetiği",
+   "name": "Silver Palace Takı Estetiği",
    "heat": "Zirvede",
-   "desc": "Gotik, barok ve saray zarafetini soğuk metalik gümüş aksesuarlarla harmanlayan popüler takı ve dekor akımı.",
-   "why": "TikTok Creative Center verilerinde #silverpalace etiketi en popüler 1. hashtag oldu.",
+   "desc": "TikTok'ta öne çıkan, gotik ve vintage esintili saray ve şato atmosferini yansıtan gösterişli gümüş takı akımı.",
+   "why": "TikTok Creative Center verilerinde 'silverpalace' etiketi trendlerde 1. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Vintage saray motifli 925 ayar kaplama gümüş yüzükler, oymalı gümüş takı tepsileri veya kadeh formunda dekoratif mumlukl",
+   "idea": "Gotik mimari esintili 925 ayar gümüş şövalye yüzükleri, barok tarzı gümüş madalyon kolyeler ve antik gümüş takı tepsiler",
    "product_keywords": [
     {
-     "keyword": "silver vintage ring set",
-     "label": "vintage gümüş yüzük seti"
+     "keyword": "vintage silver signet ring",
+     "label": "vintage gümüş şövalye yüzüğü"
     },
     {
-     "keyword": "antique silver trinket dish",
-     "label": "antika gümüş takı tabağı"
+     "keyword": "gothic palace jewelry tray",
+     "label": "gotik saray takı tepsisi"
     }
    ]
   },
   {
-   "name": "Retro Underrated TV Nostaljisi",
-   "heat": "Yeni çıktı",
-   "desc": "Ana akım dışında kalmış 80'ler ve 90'lar klasik televizyon dizilerine yönelik retro grafik ve nostalji arayışı.",
-   "why": "Google yükselen trendlerinde 'classic underrated cbs tv series' araması listelendi.",
+   "name": "Live Monetization & Yayıncı Kitleri",
+   "heat": "Yükseliyor",
+   "desc": "Canlı yayınlar üzerinden gelir elde etmek isteyen içerik üreticilerinin kullandığı görsel varlıklar, ipuçları ve şablonlar.",
+   "why": "TikTok trend hashtag'lerinde 'livemonetization' etiketi 3. sıraya yükseldi.",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "Etsy'de dijital indirme olarak sunulan TikTok canlı yayın hedef takipçisi (stream goal tracker), minimalist overlay tasa",
+   "product_keywords": [
+    {
+     "keyword": "streamer goal tracker",
+     "label": "yayıncı hedef takip panosu"
+    },
+    {
+     "keyword": "tiktok live overlay template",
+     "label": "tiktok canlı yayın şablonu"
+    }
+   ]
+  },
+  {
+   "name": "Final Fantasy VII & Midgar Retro Gaming",
+   "heat": "Yükseliyor",
+   "desc": "Yönetmen açıklamaları ve yeni final detaylarıyla yeniden ilgi gören Final Fantasy 7 evreni ve siberpunk Midgar estetiği.",
+   "why": "Google trendlerinde 'ff7 remake series director interview' araması ve Midgar temalı röportajlar hızla yükseldi.",
    "sources": [
     "Google"
    ],
-   "idea": "Nostaljik tüplü televizyon çizimli kupa bardaklar ve kült retro televizyon grafikli bez çantalar.",
+   "idea": "Lazer kesim ahşap Midgar şehir haritası duvar sanatı, reçine döküm parlayan Materia masa süsleri ve minimalist Buster Sw",
    "product_keywords": [
     {
-     "keyword": "vintage 90s tv show mug",
-     "label": "vintage 90lar dizi kupası"
+     "keyword": "midgar wood map art",
+     "label": "midgar ahşap harita sanatı"
     },
     {
-     "keyword": "retro television wall art print",
-     "label": "retro televizyon duvar posteri"
+     "keyword": "materia crystal desk prop",
+     "label": "materia kristal masa dekoru"
+    }
+   ]
+  },
+  {
+   "name": "Jumanji Retro Macera & Board Game Estetiği",
+   "heat": "Yeni çıktı",
+   "desc": "Yeni film duyurularıyla yeniden gündeme gelen, orman temalı retro ahşap kutu oyunu ve keşif macera estetiği.",
+   "why": "Google yükselen aramalarda 'jumanji open world' araması 1.000+ hacimle listeye girdi.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Ahşap oyma retro macera zarları, antik orman haritası desenli deri defterler ve eskitme ahşap oyun saklama kutuları.",
+   "product_keywords": [
+    {
+     "keyword": "wooden adventure dice box",
+     "label": "ahşap macera zar kutusu"
+    },
+    {
+     "keyword": "vintage jungle map print",
+     "label": "vintage orman haritası baskısı"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-19T23:38+00:00",
+ "trends_updated_at": "2026-12-20T02:42+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -201,12 +241,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 3
+   "count": 5
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-19T23:38+00:00"
+ "generated_at": "2026-12-20T02:42+00:00"
 }

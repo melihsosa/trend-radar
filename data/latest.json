@@ -3,107 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "Avengers Doomsday & Gambit Fandomu",
+   "name": "Avengers Doomsday & Loki Fandomu",
    "heat": "Hızla yükseliyor",
-   "desc": "Marvel'ın yeni filmi Avengers Doomsday ve Channing Tatum'un Gambit karakteri replikleri etrafında yükselen çizgi roman ve popüler kültür ilgisi.",
-   "why": "Google yükselen aramalarda 'marvel avengers doomsday post credits' 10.000+ ve Gambit haberleriyle 'channing tatum' 1.000+ aramayla yer aldı.",
+   "desc": "Marvel'ın yeni Avengers: Doomsday ve Secret Wars projelerine ilişkin gelişmelerle Loki ve Sentry karakterleri etrafında yeniden canlanan geek ve fandom kültürü.",
+   "why": "Google yükselen aramalarda 'loki', 'did sentry die in doomsday', 'marvel' ve 'marvel secret wars release date' sorgularının yoğun hacim yakalamasıyla tespit edildi.",
    "sources": [
     "Google"
    ],
-   "idea": "Gambit tarzı parlayan oyun kartı replikaları, Savage Land temalı retro illüstrasyonlu tişörtler ve Gambit alıntı çıkartm",
+   "idea": "Loki Variant ve Sentry amblemli vintage yıkamalı grafik tişörtler, holografik fandom stickerları ve metal pinler.",
    "product_keywords": [
     {
-     "keyword": "gambit playing cards",
-     "label": "gambit oyun kartları"
+     "keyword": "loki graphic tee",
+     "label": "loki baskılı tişört"
     },
     {
-     "keyword": "savage land comic t shirt",
-     "label": "savage land çizgi roman tişörtü"
+     "keyword": "marvel sentry sticker",
+     "label": "sentry temalı sticker"
     }
    ]
   },
   {
-   "name": "Silver Palace Takı Estetiği",
+   "name": "Silver Palace & Y2K Gümüş Takı Estetiği",
    "heat": "Zirvede",
-   "desc": "TikTok'ta öne çıkan, gotik ve vintage esintili saray ve şato atmosferini yansıtan gösterişli gümüş takı akımı.",
-   "why": "TikTok Creative Center verilerinde 'silverpalace' etiketi trendlerde 1. sırada yer aldı.",
+   "desc": "TikTok'ta popülerleşen, Y2K ve grunge esintili kalın gümüş yüzükler, zincirler ve gotik aksesuar kombinlerini öne çıkaran takı akımı.",
+   "why": "TikTok Creative Center verilerinde #silverpalace etiketinin doğrudan 1. sırada yer almasıyla belirlendi.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Gotik mimari esintili 925 ayar gümüş şövalye yüzükleri, barok tarzı gümüş madalyon kolyeler ve antik gümüş takı tepsiler",
+   "idea": "El yapımı dokulu gümüş yüzük setleri ve retro tarzda gümüş punk kolye tasarımları.",
    "product_keywords": [
     {
-     "keyword": "vintage silver signet ring",
-     "label": "vintage gümüş şövalye yüzüğü"
+     "keyword": "chunky silver rings",
+     "label": "kalın gümüş yüzük"
     },
     {
-     "keyword": "gothic palace jewelry tray",
-     "label": "gotik saray takı tepsisi"
+     "keyword": "y2k silver pendant necklace",
+     "label": "y2k gümüş kolye"
     }
    ]
   },
   {
-   "name": "Live Monetization & Yayıncı Kitleri",
-   "heat": "Yükseliyor",
-   "desc": "Canlı yayınlar üzerinden gelir elde etmek isteyen içerik üreticilerinin kullandığı görsel varlıklar, ipuçları ve şablonlar.",
-   "why": "TikTok trend hashtag'lerinde 'livemonetization' etiketi 3. sıraya yükseldi.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Etsy'de dijital indirme olarak sunulan TikTok canlı yayın hedef takipçisi (stream goal tracker), minimalist overlay tasa",
-   "product_keywords": [
-    {
-     "keyword": "streamer goal tracker",
-     "label": "yayıncı hedef takip panosu"
-    },
-    {
-     "keyword": "tiktok live overlay template",
-     "label": "tiktok canlı yayın şablonu"
-    }
-   ]
-  },
-  {
-   "name": "Final Fantasy VII & Midgar Retro Gaming",
-   "heat": "Yükseliyor",
-   "desc": "Yönetmen açıklamaları ve yeni final detaylarıyla yeniden ilgi gören Final Fantasy 7 evreni ve siberpunk Midgar estetiği.",
-   "why": "Google trendlerinde 'ff7 remake series director interview' araması ve Midgar temalı röportajlar hızla yükseldi.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Lazer kesim ahşap Midgar şehir haritası duvar sanatı, reçine döküm parlayan Materia masa süsleri ve minimalist Buster Sw",
-   "product_keywords": [
-    {
-     "keyword": "midgar wood map art",
-     "label": "midgar ahşap harita sanatı"
-    },
-    {
-     "keyword": "materia crystal desk prop",
-     "label": "materia kristal masa dekoru"
-    }
-   ]
-  },
-  {
-   "name": "Jumanji Retro Macera & Board Game Estetiği",
+   "name": "Yayıncı Gelirleştirme & Canlı Yayın Şablonları",
    "heat": "Yeni çıktı",
-   "desc": "Yeni film duyurularıyla yeniden gündeme gelen, orman temalı retro ahşap kutu oyunu ve keşif macera estetiği.",
-   "why": "Google yükselen aramalarda 'jumanji open world' araması 1.000+ hacimle listeye girdi.",
+   "desc": "Canlı yayın yapan bağımsız üreticilerin yayın içi bağış, etkileşim ve gelir modellerini optimize etmeye yönelik dijital araç arayışı.",
+   "why": "TikTok trend hashtag listesinde #livemonetization etiketinin 3. sıraya yükselmesiyle görüldü.",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Ahşap oyma retro macera zarları, antik orman haritası desenli deri defterler ve eskitme ahşap oyun saklama kutuları.",
+   "idea": "Etsy üzerinden anında indirilebilen dijital canlı yayın arayüz setleri (stream overlays) ve bağış hedef takip şablonları",
    "product_keywords": [
     {
-     "keyword": "wooden adventure dice box",
-     "label": "ahşap macera zar kutusu"
+     "keyword": "stream overlay package",
+     "label": "yayın arayüz paketi"
     },
     {
-     "keyword": "vintage jungle map print",
-     "label": "vintage orman haritası baskısı"
+     "keyword": "stream goal tracker template",
+     "label": "yayın hedef takip şablonu"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-20T02:42+00:00",
+ "trends_updated_at": "2026-12-20T08:50+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -233,7 +193,7 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
@@ -241,12 +201,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 5
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-20T02:42+00:00"
+ "generated_at": "2026-12-20T08:50+00:00"
 }

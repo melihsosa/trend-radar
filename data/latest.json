@@ -3,40 +3,87 @@
  "sample": false,
  "trends": [
   {
-   "name": "#silverpalace",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Silver Palace Estetiği",
+   "heat": "Zirvede",
+   "desc": "Barok saray zarafetini metalik gümüş aksesuarlar, ışıltılı detaylar ve vintage takılarla birleştiren görsel akım.",
+   "why": "TikTok trendlerinde #silverpalace etiketi 1. sıraya yerleşerek yüksek etkileşim aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Barok oymalı gümüş kaplama masa üstü el aynaları ve vintage tarzı gösterişli gümüş yüzükler.",
+   "product_keywords": [
+    {
+     "keyword": "baroque silver mirror",
+     "label": "barok gümüş ayna"
+    },
+    {
+     "keyword": "vintage silver ring",
+     "label": "vintage gümüş yüzük"
+    }
+   ]
   },
   {
-   "name": "#buckyirving",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Frankie Valli & 60'lar Retro Müzik Nostaljisi",
+   "heat": "Hızla yükseliyor",
+   "desc": "The Four Seasons solisti Frankie Valli'nin anılmasıyla yeniden canlanan, 1960'lar doo-wop ve nostaljik şarkı sözü kültürü.",
+   "why": "Google aramalarında 'frankie valli' sorgusu 10.000'den fazla hacimle en çok arananlar arasına girdi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "İkonik şarkı sözlerini içeren 60'lar retro tipografi posterleri ve vintage plak sergileme rafları.",
+   "product_keywords": [
+    {
+     "keyword": "retro music lyric poster",
+     "label": "retro şarkı sözü posteri"
+    },
+    {
+     "keyword": "vintage vinyl display stand",
+     "label": "vintage plak sergileme standı"
+    }
+   ]
   },
   {
-   "name": "#livemonetization",
+   "name": "Live Monetization Yayıncı Donanımları",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "desc": "Canlı yayınlardan doğrudan gelir elde eden içerik üreticilerinin arka plan estetiğini ve etkileşim araçlarını profesyonelleştirme hareketi.",
+   "why": "TikTok'ta #livemonetization etiketi içerik üreticileri arasında 3. sıraya yükseldi.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Canlı yayınlar için kişiselleştirilebilir akrilik QR kodlu bağış/sosyal medya masa tabelaları.",
+   "product_keywords": [
+    {
+     "keyword": "acrylic qr code tip sign",
+     "label": "akrilik qr kodlu bahşiş tabelası"
+    },
+    {
+     "keyword": "streamer neon desk sign",
+     "label": "yayıncı masaüstü neon tabela"
+    }
+   ]
+  },
+  {
+   "name": "Dark Folklore & Eggers Gotik Estetiği",
+   "heat": "Yeni çıktı",
+   "desc": "Tarihsel korku ve folklor anlatılarından ilham alan, ahşap baskı (woodcut) çizimlerle şekillenen karanlık halk efsanesi tarzı.",
+   "why": "Robert Eggers'ın projelerine dair haberlerle 'robert eggers' araması Google'da hızla yükselişe geçti.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Geleneksel ahşap oymacılığı tarzında hazırlanmış karanlık folklorik linolyum sanat baskıları.",
+   "product_keywords": [
+    {
+     "keyword": "woodcut folklore print",
+     "label": "folklorik ahşap baskı poster"
+    },
+    {
+     "keyword": "dark gothic art print",
+     "label": "karanlık gotik sanat baskısı"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-21T00:00+00:00",
+ "trends_updated_at": "2026-12-21T04:30+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -281,20 +328,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 4
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-21T00:00+00:00"
+ "generated_at": "2026-12-21T04:30+00:00"
 }

@@ -3,40 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "#silverpalace",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Silver Palace Estetiği",
+   "heat": "Zirvede",
+   "desc": "TikTok'ta öne çıkan parlak metalik dokular, gümüş takılar ve barok/saray esintili aksesuarları birleştiren nostaljik ve fütüristik stil akımı.",
+   "why": "TikTok trend listesinde '#silverpalace' etiketi 1. sıraya yükselerek popülerlik kazandı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Gotik ve saray işlemeli vintage tarz 925 ayar gümüş kaplama yüzükler veya parlak metalik gümüş takı organizatörleri.",
+   "product_keywords": [
+    {
+     "keyword": "silver palace ring",
+     "label": "gümüş saray yüzüğü"
+    },
+    {
+     "keyword": "baroque silver jewelry",
+     "label": "barok gümüş takı"
+    }
+   ]
   },
   {
-   "name": "#buckyirving",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Spider-Man: Brand New Day Fandomu",
+   "heat": "Hızla yükseliyor",
+   "desc": "Yeni Tom Holland açıklamalarıyla birlikte popüler kültür ve çizgi roman severler arasında yeniden alevlenen retro Örümcek Adam hayranlığı.",
+   "why": "Google yükselen aramalarda 'spider-man: brand new day' araması 2.000+ hacimle hızlı artış gösterdi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Retro çizgi roman estetiğinde tasarlanmış vintage yıkama fan tişörtleri ve illüstrasyonlu posterler.",
+   "product_keywords": [
+    {
+     "keyword": "spider man vintage tee",
+     "label": "örümcek adam vintage tişört"
+    },
+    {
+     "keyword": "comic aesthetic poster",
+     "label": "çizgi roman estetik poster"
+    }
+   ]
   },
   {
-   "name": "#livemonetization",
+   "name": "Live Monetization & Yayıncı Planlayıcıları",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "desc": "Canlı yayınlardan gelir elde etmek isteyen içerik üreticilerinin yayın stratejileri ve bağış/satış süreçlerini optimize etme hareketi.",
+   "why": "TikTok Creative Center verilerinde '#livemonetization' etiketi en çok kullanılanlar arasında 3. sıraya yerleşti.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "TikTok ve Twitch yayıncılarına yönelik dijital yayın planlayıcı, gelir takip tablosu ve yayın içi hedef şablonları.",
+   "product_keywords": [
+    {
+     "keyword": "streamer goal template",
+     "label": "yayıncı hedef şablonu"
+    },
+    {
+     "keyword": "tiktok live planner",
+     "label": "tiktok canlı yayın planlayıcı"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-21T13:45+00:00",
+ "trends_updated_at": "2026-12-21T22:17+00:00",
  "products": [
   {
    "name": "Kokulu mum",
@@ -281,20 +308,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-21T13:45+00:00"
+ "generated_at": "2026-12-21T22:17+00:00"
 }

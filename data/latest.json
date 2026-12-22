@@ -3,87 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Silver Palace Estetiği",
-   "heat": "Hızla yükseliyor",
-   "desc": "TikTok'ta öne çıkan, 90'lar/Y2K esintili vintage gümüş takı ve saray/gotik tarzı aksesuar trendi.",
-   "why": "TikTok Creative Center verilerinde #silverpalace etiketi 1. sırada yer aldı.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Gotik ve vintage oymalı el yapımı 925 ayar gümüş yüzükler veya saray estetiğine uygun madalyon kolyeler.",
-   "product_keywords": [
-    {
-     "keyword": "vintage silver ring",
-     "label": "vintage gümüş yüzük"
-    },
-    {
-     "keyword": "silver medallion necklace",
-     "label": "gümüş madalyon kolye"
-    }
-   ]
-  },
-  {
-   "name": "Zero to Hero Motivasyon Hareketi",
+   "name": "#silverpalace",
    "heat": "Yükseliyor",
-   "desc": "Kişisel gelişim, fitness dönüşümü ve sıfırdan başarıya ulaşma hedeflerini vurgulayan yaşam tarzı akımı.",
-   "why": "TikTok trend hashtag'lerinde #zerotohero 2. sırada yükseliş gösterdi.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Zero to Hero sloganlı spor giyim tişörtleri ve kişisel gelişim takip defterleri (habit tracker).",
-   "product_keywords": [
-    {
-     "keyword": "zero to hero gym shirt",
-     "label": "zero to hero spor tişörtü"
-    },
-    {
-     "keyword": "fitness habit tracker journal",
-     "label": "fitness alışkanlık takip defteri"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Canlı Yayın & İçerik Üretici Kültürü (Live Monetization)",
-   "heat": "Yeni çıktı",
-   "desc": "Canlı yayınlar üzerinden gelir elde eden içerik üreticilerine yönelik araç ve yayın estetiği akımı.",
-   "why": "TikTok Creative Center verilerinde #livemonetization etiketi 3. sıraya yükseldi.",
+   "name": "#zerotohero",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
     "TikTok"
    ],
-   "idea": "Canlı yayıncılar için dijital Etsy şablonları, yayın arayüz (overlay) grafik paketleri ve bağış hedef takip panoları.",
-   "product_keywords": [
-    {
-     "keyword": "stream overlay pack",
-     "label": "yayıncı arayüz paketi"
-    },
-    {
-     "keyword": "live streamer goal tracker",
-     "label": "canlı yayın hedef takip panosu"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Playoff Bracket & Tahmin Panoları",
-   "heat": "Zirvede",
-   "desc": "Spor ve fantezi ligi tutkunlarının sezon sonu eşleşmelerini ve tahminlerini görsel olarak takip etme alışkanlığı.",
-   "why": "Google aramalarında 'afc playoff picture' 20.000+ arama ve 'nfl playoff predictor' 500+ arama ile hızla yükseldi.",
+   "name": "#livemonetization",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Duvara asılabilir, silinebilir (dry-erase) kişiselleştirilmiş eşleşme/tahmin panosu veya indirilebilir lig şablonları.",
-   "product_keywords": [
-    {
-     "keyword": "dry erase playoff bracket",
-     "label": "silinebilir eşleşme panosu"
-    },
-    {
-     "keyword": "fantasy football board",
-     "label": "fantezi lig takip panosu"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-22T04:43+00:00",
+ "trends_updated_at": "2026-12-22T13:07+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -404,13 +357,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 13
   }
  },
- "generated_at": "2026-12-22T11:54+00:00"
+ "generated_at": "2026-12-22T13:07+00:00"
 }

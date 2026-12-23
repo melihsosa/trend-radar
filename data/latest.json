@@ -3,87 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Home Alone Yılbaşı Nostaljisi",
-   "heat": "Zirvede",
-   "desc": "Yılbaşı döneminde 90'lar nostaljik tatil filmi referanslarının, retro Noel desenlerinin ve film alıntılarının giyim ile dekorasyonda popülerleşmesi.",
-   "why": "Google arama trendlerinde 'home alone streaming' sorgusunun Disney+ rekorları ve tatil yayın akışıyla birlikte hızla yükselmesi.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "90'lar nostaljisi taşıyan film esintili 'Ugly Christmas Sweater' kazaklar, çoraplar ve vintage Noel ağacı süsleri.",
-   "product_keywords": [
-    {
-     "keyword": "vintage holiday sweater",
-     "label": "retro yılbaşı kazağı"
-    },
-    {
-     "keyword": "retro christmas movie ornament",
-     "label": "nostaljik film temalı yılbaşı süsü"
-    }
-   ]
-  },
-  {
-   "name": "Zero To Hero Motivasyon Akımı",
-   "heat": "Hızla yükseliyor",
-   "desc": "Kişisel dönüşüm, fitness disiplini ve sıfırdan başarıya ulaşma hikayelerini temel alan, gençlerin benimsediği spor ve yaşam tarzı hareketi.",
-   "why": "TikTok trend verilerinde #zerotohero etiketinin 2. sırada yer alması.",
+   "name": "#buckyirving",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Motivasyonel tipografi içeren oversize gym tişörtleri, motivasyon kartları ve fitness gelişim takip defterleri.",
-   "product_keywords": [
-    {
-     "keyword": "zero to hero gym shirt",
-     "label": "zero to hero spor tişörtü"
-    },
-    {
-     "keyword": "fitness transformation journal",
-     "label": "fitness gelişim günlüğü"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Made in America & Butik Zanaatkarlık",
+   "name": "#zerotohero",
    "heat": "Yükseliyor",
-   "desc": "Büyük fabrikasyon ürünler yerine yerel üretimi, küçük işletmeleri ve el emeği butik zanaatkar ürünleri destekleme eğilimi.",
-   "why": "Google verilerinde David Muir'in 'Made in America' bölümü ve öne çıkan butik yerel üreticilerle ilgili aramaların yükselmesi.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Yerel zanaatkarlar için özelleştirilebilir ahşap 'Handmade' ambalaj etiketleri ve el yapımı zanaatkar hediye setleri.",
-   "product_keywords": [
-    {
-     "keyword": "artisan handmade gift set",
-     "label": "el yapımı zanaatkar hediye seti"
-    },
-    {
-     "keyword": "custom wooden branding tags",
-     "label": "özel ahşap ürün etiketi"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Retro Macera & Kutu Oyunu Estetiği",
-   "heat": "Yeni çıktı",
-   "desc": "Jumanji evreninin yeni açık dünya oyunuyla yeniden canlanan; ahşap oymalar, egzotik haritalar ve retro macera ögeleri içeren masaüstü görsel dili.",
-   "why": "Google trendlerinde 'jumanji open world' aramasının 5000+ hacimle ani çıkış yapması.",
+   "name": "#december18",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Vintage harita desenli ahşap zar kutuları, oyma bardak altlıkları ve rustik masaüstü macera aksesuarları.",
-   "product_keywords": [
-    {
-     "keyword": "wooden adventure dice box",
-     "label": "ahşap macera zar kutusu"
-    },
-    {
-     "keyword": "vintage jungle map coaster",
-     "label": "vintage harita desenli bardak altlığı"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-23T00:52+00:00",
+ "trends_updated_at": "2026-12-23T09:19+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -397,20 +350,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 13
   }
  },
- "generated_at": "2026-12-23T00:52+00:00"
+ "generated_at": "2026-12-23T09:19+00:00"
 }

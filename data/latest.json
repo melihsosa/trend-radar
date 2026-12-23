@@ -3,87 +3,87 @@
  "sample": false,
  "trends": [
   {
-   "name": "SpaceX Starship & Roket Fandomu",
+   "name": "Home Alone Yılbaşı Nostaljisi",
    "heat": "Zirvede",
-   "desc": "SpaceX'in Starship roketini fırlatma kulesinde yakalama başarısıyla birlikte uzay havacılığı ve mühendislik meraklıları arasında oluşan coşku akımı.",
-   "why": "Google yükselen aramalarda 'spcx' 10.000+ hacimle günün en popüler konusu oldu.",
+   "desc": "Yılbaşı döneminde 90'lar nostaljik tatil filmi referanslarının, retro Noel desenlerinin ve film alıntılarının giyim ile dekorasyonda popülerleşmesi.",
+   "why": "Google arama trendlerinde 'home alone streaming' sorgusunun Disney+ rekorları ve tatil yayın akışıyla birlikte hızla yükselmesi.",
    "sources": [
     "Google"
    ],
-   "idea": "Starship kule yakalama anını gösteren minimalist blueprint posterleri, 3D baskı roket maketleri ve astronot/uzay temalı ",
+   "idea": "90'lar nostaljisi taşıyan film esintili 'Ugly Christmas Sweater' kazaklar, çoraplar ve vintage Noel ağacı süsleri.",
    "product_keywords": [
     {
-     "keyword": "starship rocket model",
-     "label": "starship roket maketi"
+     "keyword": "vintage holiday sweater",
+     "label": "retro yılbaşı kazağı"
     },
     {
-     "keyword": "space exploration poster",
-     "label": "uzay blueprint posteri"
+     "keyword": "retro christmas movie ornament",
+     "label": "nostaljik film temalı yılbaşı süsü"
     }
    ]
   },
   {
-   "name": "Zero to Hero Gelişim Kültürü",
+   "name": "Zero To Hero Motivasyon Akımı",
    "heat": "Hızla yükseliyor",
-   "desc": "Sıfırdan başarıya ulaşma, fitness ve kişisel disiplin temalı dönüşüm hikayelerini merkezine alan gençlik motivasyon akımı.",
-   "why": "TikTok trend hashtag listesinde #zerotohero 2. sırada yer aldı.",
+   "desc": "Kişisel dönüşüm, fitness disiplini ve sıfırdan başarıya ulaşma hikayelerini temel alan, gençlerin benimsediği spor ve yaşam tarzı hareketi.",
+   "why": "TikTok trend verilerinde #zerotohero etiketinin 2. sırada yer alması.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Gelişimi ve dönüşümü simgeleyen tipografik spor tişörtleri, minimalist alışkanlık takip defterleri (habit tracker) ve mo",
+   "idea": "Motivasyonel tipografi içeren oversize gym tişörtleri, motivasyon kartları ve fitness gelişim takip defterleri.",
    "product_keywords": [
     {
-     "keyword": "motivational habit tracker",
-     "label": "motivasyonel alışkanlık defteri"
+     "keyword": "zero to hero gym shirt",
+     "label": "zero to hero spor tişörtü"
     },
     {
-     "keyword": "gym typography t-shirt",
-     "label": "spor tipografi tişörtü"
+     "keyword": "fitness transformation journal",
+     "label": "fitness gelişim günlüğü"
     }
    ]
   },
   {
-   "name": "Blizzard & Cozy Kış Sığınağı",
-   "heat": "Hızla yükseliyor",
-   "desc": "Yoğun kar fırtınaları sırasında eve kapanma konforunu (hygge) ve kış hazırlığını öne çıkaran yaşam tarzı akımı.",
-   "why": "Google aramalarında 'blizzard warning' New Mexico ve çevresindeki fırtına haberleriyle hızla yükseldi.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "'Snowed In' yazılı kalın oversize sweatshirtler, el yapımı kış sığınağı aromaterapi mumları ve sıcak çikolata kış hediye",
-   "product_keywords": [
-    {
-     "keyword": "snowed in sweatshirt",
-     "label": "kış temalı sweatshirt"
-    },
-    {
-     "keyword": "winter storm cozy candle",
-     "label": "kış fırtınası mumu"
-    }
-   ]
-  },
-  {
-   "name": "Silver Palace Estetiği",
+   "name": "Made in America & Butik Zanaatkarlık",
    "heat": "Yükseliyor",
-   "desc": "Gümüş tonları, barok/saray esintili metalik takılar ve vintage saray zarafetini modern tarzla birleştiren estetik akım.",
-   "why": "TikTok popüler hashtag listesinde #silverpalace 1. sıraya yerleşti.",
+   "desc": "Büyük fabrikasyon ürünler yerine yerel üretimi, küçük işletmeleri ve el emeği butik zanaatkar ürünleri destekleme eğilimi.",
+   "why": "Google verilerinde David Muir'in 'Made in America' bölümü ve öne çıkan butik yerel üreticilerle ilgili aramaların yükselmesi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "Gotik ve barok detaylara sahip el yapımı 925 ayar gümüş yüzükler, saray mimarisi motifli kolyeler ve antik gümüş biblola",
+   "idea": "Yerel zanaatkarlar için özelleştirilebilir ahşap 'Handmade' ambalaj etiketleri ve el yapımı zanaatkar hediye setleri.",
    "product_keywords": [
     {
-     "keyword": "vintage silver ring",
-     "label": "vintage gümüş yüzük"
+     "keyword": "artisan handmade gift set",
+     "label": "el yapımı zanaatkar hediye seti"
     },
     {
-     "keyword": "baroque silver necklace",
-     "label": "barok gümüş kolye"
+     "keyword": "custom wooden branding tags",
+     "label": "özel ahşap ürün etiketi"
+    }
+   ]
+  },
+  {
+   "name": "Retro Macera & Kutu Oyunu Estetiği",
+   "heat": "Yeni çıktı",
+   "desc": "Jumanji evreninin yeni açık dünya oyunuyla yeniden canlanan; ahşap oymalar, egzotik haritalar ve retro macera ögeleri içeren masaüstü görsel dili.",
+   "why": "Google trendlerinde 'jumanji open world' aramasının 5000+ hacimle ani çıkış yapması.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Vintage harita desenli ahşap zar kutuları, oyma bardak altlıkları ve rustik masaüstü macera aksesuarları.",
+   "product_keywords": [
+    {
+     "keyword": "wooden adventure dice box",
+     "label": "ahşap macera zar kutusu"
+    },
+    {
+     "keyword": "vintage jungle map coaster",
+     "label": "vintage harita desenli bardak altlığı"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-22T20:39+00:00",
+ "trends_updated_at": "2026-12-23T00:52+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -412,5 +412,5 @@
    "count": 13
   }
  },
- "generated_at": "2026-12-22T20:39+00:00"
+ "generated_at": "2026-12-23T00:52+00:00"
 }

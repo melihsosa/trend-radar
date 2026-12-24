@@ -3,40 +3,87 @@
  "sample": false,
  "trends": [
   {
-   "name": "#buckyirving",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Winter Solstice & Yule Estetiği",
+   "heat": "Zirvede",
+   "desc": "Kış gündönümü, doğanın döngüsünü ve karanlığın aydınlığa geçişini simgeleyen manevi, botanik ve mistik bir kış kutlama akımıdır.",
+   "why": "TikTok'ta #wintersolstice etiketi ilk 3 popüler hashtag arasına girdi.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Kış gündönümü ritüel mum seti, botanik çam ve kurutulmuş portakallı süsler veya Yule sunak dekorasyonları.",
+   "product_keywords": [
+    {
+     "keyword": "winter solstice candle",
+     "label": "kış gündönümü mumu"
+    },
+    {
+     "keyword": "yule altar decor",
+     "label": "yule sunak dekoru"
+    }
+   ]
   },
   {
-   "name": "#zerotohero",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Büyülü Kahve Köşesi (Harry Potter Coffee)",
+   "heat": "Hızla yükseliyor",
+   "desc": "Harry Potter lisanslı kahve kremalarının viral lansmanıyla tetiklenen, evde tematik ve nostaljik fantastik kahve barı hazırlama akımı.",
+   "why": "Google'da 'harry potter coffee creamer' araması 500+ hacimle ani yükseliş gösterdi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Büyücülük okulu temalı seramik kahve kupaları, kahve şurubu şişeleri için özel su geçirmez etiketler veya ahşap kahve kö",
+   "product_keywords": [
+    {
+     "keyword": "wizard coffee mug",
+     "label": "büyücü temalı kahve kupası"
+    },
+    {
+     "keyword": "coffee bar wooden sign",
+     "label": "kahve barı ahşap tabela"
+    }
+   ]
   },
   {
-   "name": "#december18",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "name": "Wuthering Waves (WuWa) Fandom Estetiği",
+   "heat": "Zirvede",
+   "desc": "Popüler anime tarzı açık dünya RPG oyunu Wuthering Waves içerik üreticilerinin ve oyuncularının benimsediği anime/gaming estetiği.",
+   "why": "TikTok trend hashtag listesinde #wuwacreator 1. sıraya yükseldi.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Anime masa matları (desk mat), akrilik karakter anahtarlıkları veya dizüstü bilgisayarlar için fan sanatı vinil çıkartma",
+   "product_keywords": [
+    {
+     "keyword": "anime desk mat",
+     "label": "anime masa pedi"
+    },
+    {
+     "keyword": "acrylic gaming keychain",
+     "label": "akrilik oyun anahtarlığı"
+    }
+   ]
+  },
+  {
+   "name": "Abeto (Doğal Çam ve Köknar Kış Dekoru)",
+   "heat": "Yükseliyor",
+   "desc": "Doğal köknar ve çam ağacı motiflerinin kış mevsiminde rustik, minimal ev aksesuarlarıyla birleştiği kışlık doğa estetiği.",
+   "why": "TikTok'ta #abeto etiketi 2. sırada trend oldu.",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "Çam ve köknar kokulu el yapımı doğal soya mumları veya çam iğnesi desenli seramik takı tabakları.",
+   "product_keywords": [
+    {
+     "keyword": "pine fir soy candle",
+     "label": "çam ve köknar esanslı soya mumu"
+    },
+    {
+     "keyword": "pine botanical dish",
+     "label": "çam desenli seramik takı tabağı"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-23T18:22+00:00",
+ "trends_updated_at": "2026-12-24T00:59+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -173,13 +220,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 4
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-23T18:22+00:00"
+ "generated_at": "2026-12-24T00:59+00:00"
 }

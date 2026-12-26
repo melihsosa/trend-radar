@@ -3,7 +3,7 @@
  "sample": false,
  "trends": [
   {
-   "name": "#wuwacreator",
+   "name": "#christmaseve",
    "heat": "Yükseliyor",
    "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
    "why": "TikTok sıralaması: 1",
@@ -14,7 +14,7 @@
    "product_keywords": []
   },
   {
-   "name": "#abeto",
+   "name": "#clinteastwood",
    "heat": "Yükseliyor",
    "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
    "why": "TikTok sıralaması: 2",
@@ -25,7 +25,7 @@
    "product_keywords": []
   },
   {
-   "name": "#clinteastwood",
+   "name": "#abeto",
    "heat": "Yükseliyor",
    "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
    "why": "TikTok sıralaması: 3",
@@ -36,7 +36,7 @@
    "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-26T00:44+00:00",
+ "trends_updated_at": "2026-12-26T09:13+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -181,5 +181,5 @@
    "count": 5
   }
  },
- "generated_at": "2026-12-26T00:44+00:00"
+ "generated_at": "2026-12-26T09:13+00:00"
 }

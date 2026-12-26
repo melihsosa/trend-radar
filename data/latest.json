@@ -3,107 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "WuWa Gaming Aesthetic",
-   "heat": "Zirvede",
-   "desc": "Açık dünya RPG oyunu Wuthering Waves (WuWa) etrafında genç oyuncuların ve içerik üreticilerinin oluşturduğu anime/oyun alt kültürü.",
-   "why": "TikTok'ta '#wuwacreator' etiketinin 1. sıraya yerleşmesiyle öne çıkıyor.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "WuWa karakterlerinden ilham alan akrilik anahtarlıklar, oyun desk matleri ve holografik sticker setleri.",
-   "product_keywords": [
-    {
-     "keyword": "wuthering waves keychain",
-     "label": "wuthering waves anahtarlık"
-    },
-    {
-     "keyword": "anime desk mat",
-     "label": "anime masa pedi"
-    }
-   ]
-  },
-  {
-   "name": "Abeto & Evergreen Aesthetic",
+   "name": "#wuwacreator",
    "heat": "Yükseliyor",
-   "desc": "Doğal çam ve köknar (abeto) motiflerine dayanan organik, minimalist kış ve botanik dekorasyon akımı.",
-   "why": "TikTok trend listesinde '#abeto' etiketinin 2. sırada yer almasıyla görülüyor.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "El yapımı seramik çam ağacı süsleri, köknar kokulu soya mumları ve botanik illüstrasyonlu keten kırlent kılıfları.",
-   "product_keywords": [
-    {
-     "keyword": "pine tree ceramic ornament",
-     "label": "çam ağacı seramik süs"
-    },
-    {
-     "keyword": "evergreen soy candle",
-     "label": "köknar aromalı soya mumu"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Westerncore & Vintage Cowboy",
+   "name": "#abeto",
    "heat": "Yükseliyor",
-   "desc": "Klasik kovboy sineması, Clint Eastwood estetiği ve eskitme western detaylarını içeren nostaljik stil.",
-   "why": "TikTok'ta '#clinteastwood' etiketinin 3. sırada trend olmasıyla fark ediliyor.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
     "TikTok"
    ],
-   "idea": "Eskitme tipografik western posterleri, kovboy çizmesi nakışlı kanvas çantalar ve el yapımı deri anahtarlıklar.",
-   "product_keywords": [
-    {
-     "keyword": "western aesthetic poster",
-     "label": "western estetik poster"
-    },
-    {
-     "keyword": "cowboy embroidered tote bag",
-     "label": "kovboy nakışlı bez çanta"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Retro Bowlingcore",
-   "heat": "Yeni çıktı",
-   "desc": "70'ler ve 80'lerin nostaljik bovling salonu kültürünü ve retro spor giyim grafiklerini yeniden canlandıran akım.",
-   "why": "Google arama trendlerinde 'bowling' sorgusunun ani yükselişe geçmesiyle tespit edildi.",
+   "name": "#clinteastwood",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Retro bovling kulübü tasarımlı nakışlı polo yaka tişörtler ve vintage grafikli spor havluları.",
-   "product_keywords": [
-    {
-     "keyword": "vintage bowling shirt",
-     "label": "vintage bowling gömleği"
-    },
-    {
-     "keyword": "retro bowling club patch",
-     "label": "retro bowling arması"
-    }
-   ]
-  },
-  {
-   "name": "90s Meg Ryan Rom-Com Core",
-   "heat": "Yeni çıktı",
-   "desc": "90'lı yılların sonbahar/kış romantik komedi filmlerinin samimi, katmanlı triko ve vintage New York stilini yansıtan giyim ve yaşam estetiği.",
-   "why": "Google yükselen aramalarda 'meg ryan' sorgusunun hızla öne çıkmasıyla görülüyor.",
-   "sources": [
-    "Google"
-   ],
-   "idea": "Nostaljik kitapçı ve kahve temalı kanvas tote çantalar, oversize örgü saç bantları ve vintage film alıntılı kupalar.",
-   "product_keywords": [
-    {
-     "keyword": "90s romcom tote bag",
-     "label": "90lar rom-com bez çanta"
-    },
-    {
-     "keyword": "vintage knit headband",
-     "label": "vintage örgü saç bandı"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-25T18:01+00:00",
+ "trends_updated_at": "2026-12-26T00:44+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -240,13 +173,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-25T18:01+00:00"
+ "generated_at": "2026-12-26T00:44+00:00"
 }

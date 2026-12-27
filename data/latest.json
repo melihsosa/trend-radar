@@ -3,40 +3,68 @@
  "sample": false,
  "trends": [
   {
-   "name": "#christmaseve",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Noel Arifesi ve Çam Ağacı (Abeto) Estetiği",
+   "heat": "Zirvede",
+   "desc": "Noel arifesi kutlamaları ve geleneksel çam ağacı (abeto) temalı rustik yılbaşı hazırlıkları.",
+   "why": "TikTok'ta #christmaseve 1. sırada ve İspanyolca çam ağacı anlamına gelen #abeto 3. sırada yer alıyor; Google'da da aile Noel gelenekleri yükselişte.",
    "sources": [
-    "TikTok"
+    "TikTok",
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "El yapımı minimalist ahşap çam ağacı süsleri veya kişiselleştirilmiş Noel arifesi ahşap anı kutuları.",
+   "product_keywords": [
+    {
+     "keyword": "wooden christmas tree ornament",
+     "label": "ahşap çam ağacı süsü"
+    },
+    {
+     "keyword": "christmas eve box",
+     "label": "noel arifesi kutusu"
+    }
+   ]
   },
   {
-   "name": "#clinteastwood",
+   "name": "Vintage Western & Clint Eastwood Estetiği",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "desc": "Klasik kovboy sineması, kanun kaçağı figürleri ve retro vahşi batı Americana görsel tarzı.",
+   "why": "TikTok'ta #clinteastwood etiketi en popüler 2. sırada yer alarak genç kullanıcılar arasında western nostaljisini öne çıkardı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Eski usul tipografi ve illüstrasyon içeren vintage kovboy grafik tişörtleri ve kanvas posterler.",
+   "product_keywords": [
+    {
+     "keyword": "vintage western graphic tee",
+     "label": "vintage kovboy grafik tişört"
+    },
+    {
+     "keyword": "cowboy retro poster",
+     "label": "retro kovboy posteri"
+    }
+   ]
   },
   {
-   "name": "#abeto",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "name": "Yeni Nesil Harry Potter & Mektup Nostaljisi",
+   "heat": "Yeni çıktı",
+   "desc": "Yeni HBO Harry Potter dizisinin ikonik kabul mektubu sahneleri ve oyuncu kadrosuyla canlanan büyücülük dünyası fandomı.",
+   "why": "Google'da HBO'nun Harry Potter dizisindeki ilk bölüm mektup sahnesi ve oyuncu haberleriyle 'daniel rigby' araması hızla yükseldi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Kişiselleştirilebilir retro parşömen kabul mektupları ve balmumu mühür setleri.",
+   "product_keywords": [
+    {
+     "keyword": "personalized wizard acceptance letter",
+     "label": "kişiye özel büyücü kabul mektubu"
+    },
+    {
+     "keyword": "vintage wax seal kit",
+     "label": "vintage balmumu mühür seti"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-26T21:11+00:00",
+ "trends_updated_at": "2026-12-27T03:14+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -173,13 +201,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-26T21:11+00:00"
+ "generated_at": "2026-12-27T03:14+00:00"
 }

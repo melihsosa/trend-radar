@@ -3,68 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Noel Arifesi ve Çam Ağacı (Abeto) Estetiği",
-   "heat": "Zirvede",
-   "desc": "Noel arifesi kutlamaları ve geleneksel çam ağacı (abeto) temalı rustik yılbaşı hazırlıkları.",
-   "why": "TikTok'ta #christmaseve 1. sırada ve İspanyolca çam ağacı anlamına gelen #abeto 3. sırada yer alıyor; Google'da da aile Noel gelenekleri yükselişte.",
-   "sources": [
-    "TikTok",
-    "Google"
-   ],
-   "idea": "El yapımı minimalist ahşap çam ağacı süsleri veya kişiselleştirilmiş Noel arifesi ahşap anı kutuları.",
-   "product_keywords": [
-    {
-     "keyword": "wooden christmas tree ornament",
-     "label": "ahşap çam ağacı süsü"
-    },
-    {
-     "keyword": "christmas eve box",
-     "label": "noel arifesi kutusu"
-    }
-   ]
-  },
-  {
-   "name": "Vintage Western & Clint Eastwood Estetiği",
+   "name": "#christmaseve",
    "heat": "Yükseliyor",
-   "desc": "Klasik kovboy sineması, kanun kaçağı figürleri ve retro vahşi batı Americana görsel tarzı.",
-   "why": "TikTok'ta #clinteastwood etiketi en popüler 2. sırada yer alarak genç kullanıcılar arasında western nostaljisini öne çıkardı.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Eski usul tipografi ve illüstrasyon içeren vintage kovboy grafik tişörtleri ve kanvas posterler.",
-   "product_keywords": [
-    {
-     "keyword": "vintage western graphic tee",
-     "label": "vintage kovboy grafik tişört"
-    },
-    {
-     "keyword": "cowboy retro poster",
-     "label": "retro kovboy posteri"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
   },
   {
-   "name": "Yeni Nesil Harry Potter & Mektup Nostaljisi",
-   "heat": "Yeni çıktı",
-   "desc": "Yeni HBO Harry Potter dizisinin ikonik kabul mektubu sahneleri ve oyuncu kadrosuyla canlanan büyücülük dünyası fandomı.",
-   "why": "Google'da HBO'nun Harry Potter dizisindeki ilk bölüm mektup sahnesi ve oyuncu haberleriyle 'daniel rigby' araması hızla yükseldi.",
+   "name": "#clinteastwood",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Kişiselleştirilebilir retro parşömen kabul mektupları ve balmumu mühür setleri.",
-   "product_keywords": [
-    {
-     "keyword": "personalized wizard acceptance letter",
-     "label": "kişiye özel büyücü kabul mektubu"
-    },
-    {
-     "keyword": "vintage wax seal kit",
-     "label": "vintage balmumu mühür seti"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#abeto",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-27T03:14+00:00",
+ "trends_updated_at": "2026-12-27T12:17+00:00",
  "products": [
   {
    "name": "noel arifesi kutusu",
@@ -309,20 +281,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-27T11:20+00:00"
+ "generated_at": "2026-12-27T12:17+00:00"
 }

@@ -3,67 +3,87 @@
  "sample": false,
  "trends": [
   {
-   "name": "Christmas Haul & Gift Display",
+   "name": "Christmas Haul & Unboxing",
    "heat": "Zirvede",
-   "desc": "Gençlerin yılbaşı hediyelerini, yeni aksesuarlarını ve kozmetiklerini sergilediği 'haul' içerikleri ile bu ürünleri estetik şekilde organize etme akımı.",
-   "why": "TikTok trend hashtag listesinde '#christmashaul' 2. sırada yer alıyor.",
+   "desc": "Kullanıcıların Noel'de aldıkları veya hediye edilen ürünleri sergilediği estetik kutu açılımı ve paketleme kültürü.",
+   "why": "TikTok trend hashtag'lerinde #christmashaul ve #christmaseve ilk 2 sırada yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Haul videolarında sergilemeye uygun, kişiselleştirilebilir akrilik veya ahşap takı ve makyaj tepsisi.",
+   "idea": "Video çekimlerine uygun estetik kutu düzenleyicileri, teşekkür kartı setleri ve takı saklama keseleri.",
    "product_keywords": [
     {
-     "keyword": "personalized jewelry tray",
-     "label": "kişiselleştirilmiş takı tepsisi"
+     "keyword": "aesthetic jewelry pouch",
+     "label": "estetik takı kesesi"
     },
     {
-     "keyword": "aesthetic vanity tray",
-     "label": "estetik makyaj düzenleme tepsisi"
+     "keyword": "thank you stationery set",
+     "label": "teşekkür kartı seti"
     }
    ]
   },
   {
-   "name": "Clint Eastwood Vintage Western Estetiği",
+   "name": "Vintage Western / Spaghetti Western Aesthetic",
    "heat": "Hızla yükseliyor",
-   "desc": "Klasik western filmleri ve kovboy figürlerinin vintage grafik baskılar, retro tipografi ve nostaljik posterlerle genç modasına yansıması.",
-   "why": "TikTok popüler hashtag listesinde '#clinteastwood' 3. sırada yer alıyor.",
+   "desc": "Clint Eastwood ve klasik vahşi batı sineması nostaljisini yansıtan retro kovboy ve western estetiği.",
+   "why": "TikTok'ta #clinteastwood etiketi en çok kullanılan ve yükselen 3. hashtag konumunda.",
    "sources": [
     "TikTok"
    ],
-   "idea": "Retro esintili kovboy tipografisine sahip vintage yıkamalı grafik tişört veya bez çanta.",
+   "idea": "Vintage kovboy tipografili grafik tişörtler ve eskitme deri anahtarlıklar.",
    "product_keywords": [
     {
      "keyword": "vintage western graphic tee",
-     "label": "vintage western grafik tişört"
+     "label": "vintage western baskılı tişört"
     },
     {
-     "keyword": "retro cowboy canvas print",
-     "label": "retro kovboy kanvas tablo"
+     "keyword": "western leather keychain",
+     "label": "kovboy tarzı deri anahtarlık"
     }
    ]
   },
   {
-   "name": "Spider-Man Comic Core",
-   "heat": "Yeni çıktı",
-   "desc": "Yeni yayınlanan yapımlarla tekrar alevlenen, Y2K ve klasik çizgi roman paneli illüstrasyonlarını oda dekoru ve aksesuarlara taşıyan akım.",
-   "why": "Google'da 'spider man brand new day netflix' araması hızla yükselişe geçmiş durumda.",
+   "name": "90s Nostalgia Reunion Core",
+   "heat": "Yükseliyor",
+   "desc": "Macaulay Culkin ve Catherine O'Hara'nın buluşmasıyla tetiklenen 90'lar aile filmleri ve popüler kültür nostaljisi.",
+   "why": "Google trendlerinde 'macaulay culkin catherine o'hara reunion' araması hızla yükseliyor.",
    "sources": [
     "Google"
    ],
-   "idea": "Retro çizgi roman panel tasarımlı emaye rozetler veya minimalist süper kahraman motifli dokuma anahtarlıklar.",
+   "idea": "90'lar sinema alıntıları içeren nostaljik kanvas bez çantalar ve retro çıkartma paketleri.",
    "product_keywords": [
     {
-     "keyword": "comic book enamel pin",
-     "label": "çizgi roman emaye pini"
+     "keyword": "90s retro quote tote bag",
+     "label": "90'lar retro bez çanta"
     },
     {
-     "keyword": "retro superhero keychain",
-     "label": "retro süper kahraman anahtarlığı"
+     "keyword": "vintage movie sticker pack",
+     "label": "nostaljik film çıkartma paketi"
+    }
+   ]
+  },
+  {
+   "name": "Period Drama & Cozy British Aesthetic",
+   "heat": "Yeni çıktı",
+   "desc": "PBS Masterpiece yapımlarının etkisiyle yükselen tarihi dönem dizisi, vintage İngiliz çay saati ve edebiyat estetiği.",
+   "why": "Google'da 'pbs masterpiece shows beyond 2027' araması yükselen sorgular arasına girdi.",
+   "sources": [
+    "Google"
+   ],
+   "idea": "Dönem draması esintili seramik çay kupaları ve vintage botanik desenli metal kitap ayraçları.",
+   "product_keywords": [
+    {
+     "keyword": "period drama ceramic mug",
+     "label": "dönem dizisi seramik kupa"
+    },
+    {
+     "keyword": "vintage brass bookmark",
+     "label": "vintage pirinç kitap ayracı"
     }
    ]
   }
  ],
- "trends_updated_at": "2026-12-29T05:10+00:00",
+ "trends_updated_at": "2026-12-29T14:09+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -216,7 +236,7 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
@@ -224,12 +244,12 @@
   },
   "Yapay zeka": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-29T12:54+00:00"
+ "generated_at": "2026-12-29T14:09+00:00"
 }

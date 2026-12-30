@@ -3,67 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Christmas Haul & Unboxing",
-   "heat": "Zirvede",
-   "desc": "Gençlerin Noel'de aldıkları hediyeleri estetik düzenlemelerle sergilediği ve kutu açılışlarını paylaştığı viral video akımı.",
-   "why": "TikTok trend listesinde #christmashaul etiketi 2. sırada yer alıyor.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Yeni alınan hediyeleri, parfümleri ve takıları videolarda sergilemek için estetik akrilik/seramik takı ve vitrin tepsisi",
-   "product_keywords": [
-    {
-     "keyword": "aesthetic jewelry tray",
-     "label": "estetik takı tepsisi"
-    },
-    {
-     "keyword": "haul display stand",
-     "label": "sergileme standı"
-    }
-   ]
-  },
-  {
-   "name": "Christmas Eve Keepsakes",
-   "heat": "Zirvede",
-   "desc": "Noel arifesine özel hazırlanan mini hediyelerin, pijamaların ve anı eşyalarının paylaşıldığı kutlama akımı.",
-   "why": "TikTok trend listesinde #christmaseve etiketi 1. sırada bulunuyor.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "İsim yazılabilir kişiselleştirilmiş ahşap Noel arifesi hediye ve anı kutusu.",
-   "product_keywords": [
-    {
-     "keyword": "personalized christmas eve box",
-     "label": "kişiye özel yılbaşı kutusu"
-    },
-    {
-     "keyword": "wooden keepsake box",
-     "label": "ahşap anı kutusu"
-    }
-   ]
-  },
-  {
-   "name": "Retro Western & Clint Eastwood Aesthetic",
+   "name": "#christmaseve",
    "heat": "Yükseliyor",
-   "desc": "Klasik kovboy sineması, vahşi batı motifleri ve nostaljik Clint Eastwood görselleri etrafında şekillenen retro estetik akımı.",
-   "why": "TikTok trend listesinde #clinteastwood etiketi 3. sırada yer alıyor.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Eskitme baskılı retro Western kovboy grafik tişörtü veya tipografik duvar posteri.",
-   "product_keywords": [
-    {
-     "keyword": "vintage western graphic tee",
-     "label": "vintage western tişört"
-    },
-    {
-     "keyword": "spaghetti western poster",
-     "label": "kovboy film posteri"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#christmashaul",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#clinteastwood",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-30T03:59+00:00",
+ "trends_updated_at": "2026-12-30T13:19+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -308,20 +281,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-30T12:05+00:00"
+ "generated_at": "2026-12-30T13:19+00:00"
 }

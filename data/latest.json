@@ -3,67 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Christmas Haul Kültürü",
-   "heat": "Zirvede",
-   "desc": "Gençlerin tatil dönemi hediyelerini, kozmetik ve moda alışverişlerini video açılışlarıyla sergilediği viral kutu açma ve tüketim akımı.",
-   "why": "TikTok etiket trendlerinde #christmashaul 3. sırada, #christmaseve ise 1. sırada yer alıyor.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Haul videoları ve hediye düzenleme için estetik kanvas haul çantaları veya organizer pouch setleri.",
-   "product_keywords": [
-    {
-     "keyword": "aesthetic haul tote bag",
-     "label": "estetik haul bez çanta"
-    },
-    {
-     "keyword": "canvas organizer pouch",
-     "label": "kanvas organizer kılıfı"
-    }
-   ]
-  },
-  {
-   "name": "Retro Western & Clint Eastwood Estetiği",
-   "heat": "Hızla yükseliyor",
-   "desc": "Klasik Western sineması ve kovboy figürlerinin genç içerik üreticileri arasında nostaljik bir stil ve video akımı olarak canlanması.",
-   "why": "TikTok'ta #clinteastwood etiketi en popüler etiketler arasında 2. sıraya yükselmiş durumda.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Vintage eskitme Western grafik tişörtler veya retro film illüstrasyonlu duvar posterleri.",
-   "product_keywords": [
-    {
-     "keyword": "vintage western graphic tee",
-     "label": "vintage western grafik tişört"
-    },
-    {
-     "keyword": "retro cowboy movie poster",
-     "label": "retro kovboy film posteri"
-    }
-   ]
-  },
-  {
-   "name": "Kripto & Bitcoin Hatıra Objeleri",
+   "name": "#christmaseve",
    "heat": "Yükseliyor",
-   "desc": "Kripto piyasasındaki hareketlenmeyle birlikte yatırımcı toplulukları ve genç trader'lar arasında sembolik masa aksesuarlarına duyulan ilgi.",
-   "why": "Google yükselen aramalarda 'bitcoin' 1000+ hacimle ani bir çıkış yakaladı.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
-    "Google"
+    "TikTok"
    ],
-   "idea": "Masaüstü için pirinç veya altın kaplama hatıra Bitcoin madalyonu ve özel sergileme standı.",
-   "product_keywords": [
-    {
-     "keyword": "physical commemorative bitcoin",
-     "label": "fiziksel hatıra bitcoin"
-    },
-    {
-     "keyword": "crypto desk display",
-     "label": "kripto masaüstü sergileme standı"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#clinteastwood",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#christmashaul",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2026-12-31T01:29+00:00",
+ "trends_updated_at": "2026-12-31T09:56+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -308,20 +281,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 10
   }
  },
- "generated_at": "2026-12-31T01:29+00:00"
+ "generated_at": "2026-12-31T09:56+00:00"
 }

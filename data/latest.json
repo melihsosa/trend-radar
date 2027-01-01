@@ -3,40 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "#christmaseve",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Christmas Haul Estetiği",
+   "heat": "Zirvede",
+   "desc": "Gençlerin Noel'de aldıkları hediyeleri estetik videolarla sergilediği, düzenleme ve kutu açılışı odaklı viral içerik akımı.",
+   "why": "TikTok'ta '#christmashaul', '#christmashaul2026' ve '#christmaseve' etiketleri en çok izlenen trendlerin başında yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Açılan hediyeleri ve yeni eşyaları sergilemek veya düzenlemek için kişiselleştirilebilir akrilik kozmetik tepsisi ve kad",
+   "product_keywords": [
+    {
+     "keyword": "acrylic display tray",
+     "label": "akrilik sergileme tepsisi"
+    },
+    {
+     "keyword": "personalized velvet jewelry pouch",
+     "label": "kişiselleştirilmiş kadife takı çantası"
+    }
+   ]
   },
   {
-   "name": "#clinteastwood",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Wizard Academy / Büyücülük Nostaljisi",
+   "heat": "Hızla yükseliyor",
+   "desc": "Yeni Harry Potter dizi bölümlerinin yayınlanmasıyla yeniden alevlenen karanlık akademi ve büyücülük dünyası temalı tasarım dalgası.",
+   "why": "Google yükselen aramalarda 'harry potter episode 3' sorgusu doğrudan yüksek hacimle listeleniyor.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Telif haklarına girmeden büyücülük ve gizemli akademi temasını yansıtan vintage balmumu mühür damgaları ve sihirli asa s",
+   "product_keywords": [
+    {
+     "keyword": "vintage wax seal stamp kit",
+     "label": "vintage balmumu mühür seti"
+    },
+    {
+     "keyword": "magic wand display stand",
+     "label": "asa sergileme standı"
+    }
+   ]
   },
   {
-   "name": "#christmashaul",
+   "name": "Matrix Core & Tunnel Fashion",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "desc": "Sporcuların maç öncesi tünel yürüyüşlerinde benimsediği, Matrix filminden ilham alan fütüristik, siyah ve distopik sokak stili.",
+   "why": "Google'da Joe Burrow'un 'Neo / Matrix' tarzı maç öncesi stili ve kıyafetleri yüksek arama trafiği yakaladı.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Cyberpunk ve Neo estetiğini yakalayan fütüristik çerçevesiz güneş gözlükleri ve endüstriyel minimalist metal kolyeler.",
+   "product_keywords": [
+    {
+     "keyword": "cyberpunk rimless sunglasses",
+     "label": "fütüristik çerçevesiz güneş gözlüğü"
+    },
+    {
+     "keyword": "industrial chain necklace",
+     "label": "endüstriyel zincir kolye"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2026-12-31T19:12+00:00",
+ "trends_updated_at": "2027-01-01T01:44+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -173,13 +200,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2026-12-31T19:12+00:00"
+ "generated_at": "2027-01-01T01:44+00:00"
 }

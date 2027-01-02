@@ -3,40 +3,68 @@
  "sample": false,
  "trends": [
   {
-   "name": "#christmaseve",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "name": "Churro Bear",
+   "heat": "Hızla yükseliyor",
+   "desc": "Tatlı ve sevimli ayı figürünü churro hamur tatlısı temasıyla birleştiren viral karakter ve kawaii illüstrasyon akımı.",
+   "why": "TikTok trend hashtag listesinde 3. sırada yer alarak hızla dikkat çekiyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Churro Bear karakterli vinil sticker paketleri, akrilik anahtarlıklar veya işlemeli bez çantalar.",
+   "product_keywords": [
+    {
+     "keyword": "churro bear sticker",
+     "label": "churro ayı sticker"
+    },
+    {
+     "keyword": "churro bear keychain",
+     "label": "churro ayı anahtarlık"
+    }
+   ]
   },
   {
-   "name": "#christmashaul",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "Times Square New Year's Eve",
+   "heat": "Zirvede",
+   "desc": "Yılbaşı gecesi geri sayımı ve Times Square kutlamalarının yarattığı parti, hatıra ve geri sayım coşkusu kültürü.",
+   "why": "TikTok'ta 1. sıradaki 'newyearseve' etiketi ile Google'da 200.000+ hacme ulaşan 'times square' aramasıyla eş zamanlı zirvede.",
    "sources": [
-    "TikTok"
+    "TikTok",
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Times Square silüetli hatıra posterleri, özel tarihli parti süsleri ve hatıra kutlama bardakları.",
+   "product_keywords": [
+    {
+     "keyword": "times square new year print",
+     "label": "times square yılbaşı posteri"
+    },
+    {
+     "keyword": "new years eve party decor",
+     "label": "yılbaşı partisi süslemeleri"
+    }
+   ]
   },
   {
-   "name": "#christmashaul2026",
+   "name": "Go Live Grow Fast (Streamer Aesthetic)",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "desc": "Genç içerik üreticileri ve canlı yayıncılar arasındaki büyüme azmini, yayın arka planı estetiğini ve masaüstü setup kültürünü yansıtan akım.",
+   "why": "TikTok Creative Center verilerinde 'golivegrowfast' etiketiyle 2. sırada yer alıyor.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Canlı yayıncılar için masa üstü LED 'Go Live' akrilik tabelaları veya yayıncı arka planı kanvas bannerları.",
+   "product_keywords": [
+    {
+     "keyword": "go live neon sign",
+     "label": "go live neon tabela"
+    },
+    {
+     "keyword": "streamer backdrop banner",
+     "label": "yayıncı arka plan flaması"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2027-01-01T19:12+00:00",
+ "trends_updated_at": "2027-01-02T01:45+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -166,20 +194,20 @@
   },
   "Reddit": {
    "ok": false,
-   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 404 Client Error: Not Found for url: https://www.reddit.com/r/GenZ/top/.rss"
+   "error": "r/OutOfTheLoop: 404 Client Error: Not Found for url: https://www.reddit.com/r/OutOfTheLoop/top/.rss?t=week&limit=15; r/GenZ: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/GenZ/"
   },
   "Google": {
    "ok": true,
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2027-01-01T19:12+00:00"
+ "generated_at": "2027-01-02T01:45+00:00"
 }

@@ -3,68 +3,40 @@
  "sample": false,
  "trends": [
   {
-   "name": "Churro Bear",
-   "heat": "Hızla yükseliyor",
-   "desc": "Tatlı ve sevimli ayı figürünü churro hamur tatlısı temasıyla birleştiren viral karakter ve kawaii illüstrasyon akımı.",
-   "why": "TikTok trend hashtag listesinde 3. sırada yer alarak hızla dikkat çekiyor.",
-   "sources": [
-    "TikTok"
-   ],
-   "idea": "Churro Bear karakterli vinil sticker paketleri, akrilik anahtarlıklar veya işlemeli bez çantalar.",
-   "product_keywords": [
-    {
-     "keyword": "churro bear sticker",
-     "label": "churro ayı sticker"
-    },
-    {
-     "keyword": "churro bear keychain",
-     "label": "churro ayı anahtarlık"
-    }
-   ]
-  },
-  {
-   "name": "Times Square New Year's Eve",
-   "heat": "Zirvede",
-   "desc": "Yılbaşı gecesi geri sayımı ve Times Square kutlamalarının yarattığı parti, hatıra ve geri sayım coşkusu kültürü.",
-   "why": "TikTok'ta 1. sıradaki 'newyearseve' etiketi ile Google'da 200.000+ hacme ulaşan 'times square' aramasıyla eş zamanlı zirvede.",
-   "sources": [
-    "TikTok",
-    "Google"
-   ],
-   "idea": "Times Square silüetli hatıra posterleri, özel tarihli parti süsleri ve hatıra kutlama bardakları.",
-   "product_keywords": [
-    {
-     "keyword": "times square new year print",
-     "label": "times square yılbaşı posteri"
-    },
-    {
-     "keyword": "new years eve party decor",
-     "label": "yılbaşı partisi süslemeleri"
-    }
-   ]
-  },
-  {
-   "name": "Go Live Grow Fast (Streamer Aesthetic)",
+   "name": "#newyearseve",
    "heat": "Yükseliyor",
-   "desc": "Genç içerik üreticileri ve canlı yayıncılar arasındaki büyüme azmini, yayın arka planı estetiğini ve masaüstü setup kültürünü yansıtan akım.",
-   "why": "TikTok Creative Center verilerinde 'golivegrowfast' etiketiyle 2. sırada yer alıyor.",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 1",
    "sources": [
     "TikTok"
    ],
-   "idea": "Canlı yayıncılar için masa üstü LED 'Go Live' akrilik tabelaları veya yayıncı arka planı kanvas bannerları.",
-   "product_keywords": [
-    {
-     "keyword": "go live neon sign",
-     "label": "go live neon tabela"
-    },
-    {
-     "keyword": "streamer backdrop banner",
-     "label": "yayıncı arka plan flaması"
-    }
-   ]
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#golivegrowfast",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 2",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
+  },
+  {
+   "name": "#churrobear",
+   "heat": "Yükseliyor",
+   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
+   "why": "TikTok sıralaması: 3",
+   "sources": [
+    "TikTok"
+   ],
+   "idea": "",
+   "product_keywords": []
   }
  ],
- "trends_updated_at": "2027-01-02T01:45+00:00",
+ "trends_updated_at": "2027-01-02T09:44+00:00",
  "products": [
   {
    "name": "Telefon süsü",
@@ -201,13 +173,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2027-01-02T01:45+00:00"
+ "generated_at": "2027-01-02T09:44+00:00"
 }

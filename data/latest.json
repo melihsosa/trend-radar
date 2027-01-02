@@ -3,40 +3,67 @@
  "sample": false,
  "trends": [
   {
-   "name": "#newyearseve",
+   "name": "Churro Bear Estetiği",
    "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 1",
+   "desc": "Tatlı ve hamur işi konseptini sevimli ayı figürüyle buluşturan kawaii karakter ve pelüş trendi.",
+   "why": "TikTok Creative Center verilerinde #churrobear etiketi popülerlikte 3. sıraya yükseldi.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "El yapımı churro ayı şeklinde amigurumi anahtarlıklar, vinil çıkartmalar ve punch nakış bardak altlıkları.",
+   "product_keywords": [
+    {
+     "keyword": "churro bear plush",
+     "label": "churro ayı pelüşü"
+    },
+    {
+     "keyword": "cute bear keychain",
+     "label": "sevimli ayı anahtarlık"
+    }
+   ]
   },
   {
-   "name": "#golivegrowfast",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 2",
+   "name": "New Year's Eve Kutlama ve Parti Teması",
+   "heat": "Zirvede",
+   "desc": "Yılbaşı gecesi eğlencelerine, geri sayım etkinliklerine ve yeni başlangıçlara odaklanan kutlama akımı.",
+   "why": "TikTok trend hashtag listesinde #newyearseve etiketi 1. sırada yer aldı.",
    "sources": [
     "TikTok"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Işıltılı parti taçları, kişiselleştirilebilir geri sayım gözlükleri ve hatıra fotoğraf alanı süslemeleri.",
+   "product_keywords": [
+    {
+     "keyword": "new years eve party props",
+     "label": "yılbaşı partisi aksesuarları"
+    },
+    {
+     "keyword": "new year party glasses",
+     "label": "yeni yıl parti gözlüğü"
+    }
+   ]
   },
   {
-   "name": "#churrobear",
-   "heat": "Yükseliyor",
-   "desc": "Yapay zeka yorumu bugün alınamadı; TikTok'taki popüler hashtag listesinden.",
-   "why": "TikTok sıralaması: 3",
+   "name": "MCU Secret Wars Çizgi Roman Fandomu",
+   "heat": "Yeni çıktı",
+   "desc": "Marvel'ın Secret Wars sonrası dönemiyle ilgili resmi planların açıklanmasıyla canlanan süper kahraman ve retro çizgi roman estetiği.",
+   "why": "Google yükselen aramalarda 'mcu slate after secret wars' sorgusu ani artış gösterdi.",
    "sources": [
-    "TikTok"
+    "Google"
    ],
-   "idea": "",
-   "product_keywords": []
+   "idea": "Vintage tarzda tasarlanmış Secret Wars temalı grafik tişörtler, fan yapımı retro posterler ve bez çantalar.",
+   "product_keywords": [
+    {
+     "keyword": "secret wars graphic tee",
+     "label": "secret wars grafik tişört"
+    },
+    {
+     "keyword": "retro comic poster",
+     "label": "retro çizgi roman posteri"
+    }
+   ]
   }
  ],
- "trends_updated_at": "2027-01-02T09:44+00:00",
+ "trends_updated_at": "2027-01-02T17:39+00:00",
  "products": [
   {
    "name": "Tığ işi çanta",
@@ -173,13 +200,13 @@
    "count": 10
   },
   "Yapay zeka": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "ok": true,
+   "count": 3
   },
   "Talep ölçümü": {
    "ok": true,
    "count": 5
   }
  },
- "generated_at": "2027-01-02T11:39+00:00"
+ "generated_at": "2027-01-02T17:39+00:00"
 }
